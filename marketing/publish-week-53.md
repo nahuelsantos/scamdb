@@ -5,7 +5,7 @@ Every post, Reel, Story and X post for the week, in order. Times are **your time
 **Two ways to publish, same content:**
 
 - **Dispatch:** `marketing/dispatch/2026-W53.json` has the week as drafts (every caption, file and time). Send it with
-  `node marketing/tools/send-dispatch.mjs 2026-W53`, then review and approve in Dispatch. Dispatch can’t do the steps marked ✋, so those stay
+  `node marketing/tools/send-dispatch.mjs 2026-W53`, then review and approve in Dispatch. Dispatch sends alt text and Reel covers, reminds you of stickers and Highlights; the steps marked ✋ stay
   with you (a few minutes a day).
 - **By hand:** everything is in `scamdb-week53.zip`: one folder per day, `copy/` with every post file, `stories/` and `highlights/`.
 
@@ -15,11 +15,11 @@ here: it is the Dispatch version, one post with no link (“link in bio” inste
 
 ## Mon Dec 28
 
-**15:00** (09:00 ET) · **Instagram Story** · `stories/s53-mon-theme.png` · Dispatch posts it as is.
+**15:00** (09:00 ET) · **Instagram Story** · `stories/s53-mon-theme.png` · Dispatch posts it as is. Highlight: **Scams**.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Scam of the week
 - Images, in order: `12-28/w53-mon-tax-refund-01-ig.png`, `12-28/w53-mon-tax-refund-02-ig.png`, `12-28/w53-mon-tax-refund-03-ig.png`, `12-28/w53-mon-tax-refund-04-ig.png`, `12-28/w53-mon-tax-refund-05-ig.png`
-- Caption: `copy/w53-mon-tax-refund.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w53-mon-tax-refund.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 **18:00** (12:00 ET) · **X video** · Video 14 · `12-28/scamdb-video14-tax-refund.mp4`
 
@@ -36,13 +36,13 @@ The IRS doesn’t text you for bank details. Type the address yourself.
 
 **23:30** (17:30 ET) · **Instagram Reel** · Video 14: You’re owed a refund
 - Video: `12-28/scamdb-video14-tax-refund.mp4` · Cover: `12-28/video14-cover.png` · Caption: `copy/w53-mon-video14.md` → **ig**
-- ✋ Once it’s live: set the cover (Reel → ⋯ → Edit → Edit cover → add from camera roll), share it to your Story (paper plane → Add to story), and add that Story to its Highlight.
+- Dispatch sets the cover. ✋ Once it’s live: share it to your Story (paper plane → Add to story) and add that Story to the **Scams** Highlight.
 
 ## Tue Dec 29
 
 **18:00** (12:00 ET) · **Instagram carousel** · Behind scamdb
 - Images, in order: `12-29/w53-tue-year-in-scamdb-01-ig.png`, `12-29/w53-tue-year-in-scamdb-02-ig.png`
-- Caption: `copy/w53-tue-year-in-scamdb.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w53-tue-year-in-scamdb.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 **18:00** (12:00 ET) · **X post with image** · Behind scamdb · `12-29/w53-tue-year-in-scamdb-03-x.png`
 
@@ -63,11 +63,11 @@ Got one, scam or genuine? Send it to us (link in bio).
 
 ## Thu Dec 31 · New Year’s Eve
 
-**15:00** (09:00 ET) · **Instagram Story** · `stories/s53-thu-new-year.png` · Dispatch posts it as is.
+**15:00** (09:00 ET) · **Instagram Story** · `stories/s53-thu-new-year.png` · Dispatch posts it as is. Highlight: **How it works**.
 
 **16:00** (10:00 ET) · **Instagram Reel** · Video 15: Three rules for 2027
 - Video: `12-31/scamdb-video15-three-rules.mp4` · Cover: `12-31/video15-cover.png` · Caption: `copy/w53-thu-video15.md` → **ig**
-- ✋ Once it’s live: set the cover (Reel → ⋯ → Edit → Edit cover → add from camera roll), share it to your Story (paper plane → Add to story), and add that Story to its Highlight.
+- Dispatch sets the cover. ✋ Once it’s live: share it to your Story (paper plane → Add to story) and add that Story to the **How it works** Highlight.
 
 **16:00** (10:00 ET) · **X video** · Video 15 · `12-31/scamdb-video15-three-rules.mp4`
 
@@ -86,11 +86,11 @@ Happy New Year.
 
 **18:00** (12:00 ET) · **Instagram post** · How the trick works
 - Images, in order: `12-31/w53-thu-new-year-01-ig.png`
-- Caption: `copy/w53-thu-new-year.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w53-thu-new-year.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 ## Fri Jan 1 · New Year’s Day
 
-**18:00** (12:00 ET) · **Instagram Story** · `stories/s53-fri-2027.png` · Dispatch posts it as is.
+**18:00** (12:00 ET) · **Instagram Story** · `stories/s53-fri-2027.png` · Dispatch posts it as is. Highlight: **Scams**.
 
 ## Highlights (by hand, a minute each)
 

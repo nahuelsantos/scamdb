@@ -5,7 +5,7 @@ Every post, Reel, Story and X post for the week, in order. Times are **your time
 **Two ways to publish, same content:**
 
 - **Dispatch:** `marketing/dispatch/2026-W52.json` has the week as drafts (every caption, file and time). Send it with
-  `node marketing/tools/send-dispatch.mjs 2026-W52`, then review and approve in Dispatch. Dispatch can’t do the steps marked ✋, so those stay
+  `node marketing/tools/send-dispatch.mjs 2026-W52`, then review and approve in Dispatch. Dispatch sends alt text and Reel covers, reminds you of stickers and Highlights; the steps marked ✋ stay
   with you (a few minutes a day).
 - **By hand:** everything is in `scamdb-week52.zip`: one folder per day, `copy/` with every post file, `stories/` and `highlights/`.
 
@@ -15,11 +15,11 @@ here: it is the Dispatch version, one post with no link (“link in bio” inste
 
 ## Mon Dec 21
 
-**15:00** (09:00 ET) · **Instagram Story** · `stories/s52-mon-theme.png` · Dispatch posts it as is.
+**15:00** (09:00 ET) · **Instagram Story** · `stories/s52-mon-theme.png` · Dispatch posts it as is. Highlight: **Scams**.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Scam of the week
 - Images, in order: `12-21/w52-mon-utility-01-ig.png`, `12-21/w52-mon-utility-02-ig.png`, `12-21/w52-mon-utility-03-ig.png`, `12-21/w52-mon-utility-04-ig.png`, `12-21/w52-mon-utility-05-ig.png`
-- Caption: `copy/w52-mon-utility.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w52-mon-utility.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 **18:00** (12:00 ET) · **X video** · Video 7 · `12-21/scamdb-video7-utility.mp4`
 
@@ -34,13 +34,13 @@ That’s the point: panic makes you pay fast. Real utilities warn you in writing
 
 **23:30** (17:30 ET) · **Instagram Reel** · Video 7: Pay now or your power goes off
 - Video: `12-21/scamdb-video7-utility.mp4` · Cover: `12-21/video7-cover.png` · Caption: `copy/w52-mon-video7.md` → **ig**
-- ✋ Once it’s live: set the cover (Reel → ⋯ → Edit → Edit cover → add from camera roll), share it to your Story (paper plane → Add to story), and add that Story to its Highlight.
+- Dispatch sets the cover. ✋ Once it’s live: share it to your Story (paper plane → Add to story) and add that Story to the **Scams** Highlight.
 
 ## Tue Dec 22
 
 **18:00** (12:00 ET) · **Instagram carousel** · How the trick works
 - Images, in order: `12-22/w52-tue-secrecy-01-ig.png`, `12-22/w52-tue-secrecy-02-ig.png`
-- Caption: `copy/w52-tue-secrecy.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w52-tue-secrecy.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 **18:00** (12:00 ET) · **X post with image** · How the trick works · `12-22/w52-tue-secrecy-03-x.png`
 
@@ -57,13 +57,13 @@ Got one, scam or genuine? Send it to us (link in bio).
 
 ## Wed Dec 23
 
-**15:00** (09:00 ET) · ✋ **Instagram Story, by hand** · `stories/s52-wed-quiz.png`
+**15:00** (09:00 ET) · **Instagram Story with a sticker** · `stories/s52-wed-quiz.png` · Highlight: **Real or scam?**
 - Add a **Poll** sticker over the empty space under B: question “Which is the scam?”, answers “A” / “B”.
-- Not in Dispatch: Instagram doesn’t let apps add stickers.
+- Dispatch posts the frame; add the sticker in Instagram within 15 minutes (open the Story → Edit). Dispatch reminds you.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Real or scam?
 - Images, in order: `12-23/w52-wed-real-or-scam-verification-01-ig.png`, `12-23/w52-wed-real-or-scam-verification-02-ig.png`
-- Caption: `copy/w52-wed-real-or-scam-verification.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w52-wed-real-or-scam-verification.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 **18:00** (12:00 ET) · **X post with image** · Real or scam? · `12-23/w52-wed-real-or-scam-verification-03-x.png`
 
@@ -91,11 +91,11 @@ Got one, scam or genuine? Send it to us (link in bio).
 
 ## Thu Dec 24 · Christmas Eve
 
-**12:00** (06:00 ET) · **Instagram Story** · `stories/s52-thu-answer.png` · Dispatch posts it as is.
+**12:00** (06:00 ET) · **Instagram Story** · `stories/s52-thu-answer.png` · Dispatch posts it as is. Highlight: **Real or scam?**.
 
 **15:00** (09:00 ET) · **Instagram post** · How the trick works
 - Images, in order: `12-24/w52-thu-christmas-eve-01-ig.png`
-- Caption: `copy/w52-thu-christmas-eve.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w52-thu-christmas-eve.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 **15:00** (09:00 ET) · **X video** · Video 12 · `12-24/scamdb-video12-code-word.mp4`
 
@@ -112,11 +112,11 @@ Merry Christmas.
 
 **23:30** (17:30 ET) · **Instagram Reel** · Video 12: This isn’t really me talking (Christmas Eve)
 - Video: `12-24/scamdb-video12-code-word.mp4` · Cover: `12-24/video12-cover.png` · Caption: `copy/w52-thu-video12.md` → **ig**
-- ✋ Once it’s live: set the cover (Reel → ⋯ → Edit → Edit cover → add from camera roll), share it to your Story (paper plane → Add to story), and add that Story to its Highlight.
+- Dispatch sets the cover. ✋ Once it’s live: share it to your Story (paper plane → Add to story) and add that Story to the **Scams** Highlight.
 
 ## Fri Dec 25 · Christmas
 
-**16:00** (10:00 ET) · **Instagram Story** · `stories/s52-fri-christmas.png` · Dispatch posts it as is.
+**16:00** (10:00 ET) · **Instagram Story** · `stories/s52-fri-christmas.png` · Dispatch posts it as is. Highlight: **Scams**.
 
 **16:00** (10:00 ET) · **X text post**
 
@@ -133,11 +133,11 @@ Got one, scam or genuine? Send it to us (link in bio).
 
 ## Sat Dec 26 · Boxing Day (UK, Canada, Australia, NZ)
 
-**10:00** (04:00 ET) · **Instagram Story** · `stories/s52-sat-boxing-day.png` · Dispatch posts it as is.
+**10:00** (04:00 ET) · **Instagram Story** · `stories/s52-sat-boxing-day.png` · Dispatch posts it as is. Highlight: **Scams**.
 
 **10:00** (04:00 ET) · **Instagram Reel** · Video 13: Boxing Day, check the shop first
 - Video: `12-26/scamdb-video13-boxing-day.mp4` · Cover: `12-26/video13-cover.png` · Caption: `copy/w52-sat-video13.md` → **ig**
-- ✋ Once it’s live: set the cover (Reel → ⋯ → Edit → Edit cover → add from camera roll), share it to your Story (paper plane → Add to story), and add that Story to its Highlight.
+- Dispatch sets the cover. ✋ Once it’s live: share it to your Story (paper plane → Add to story) and add that Story to the **Scams** Highlight.
 
 **10:00** (04:00 ET) · **X video** · Video 13 · `12-26/scamdb-video13-boxing-day.mp4`
 
@@ -154,7 +154,7 @@ If it goes wrong, it’s not your fault. Call your card provider.
 
 **14:00** (08:00 ET) · **Instagram carousel** · Around the world
 - Images, in order: `12-26/w52-sat-boxing-day-01-ig.png`, `12-26/w52-sat-boxing-day-02-ig.png`
-- Caption: `copy/w52-sat-boxing-day.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w52-sat-boxing-day.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 ## Highlights (by hand, a minute each)
 

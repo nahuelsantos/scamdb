@@ -41,9 +41,19 @@ if (!ig) throw new Error('No scamdb Instagram account in Dispatch: connect it in
 const project = ig.project_id;
 if (!x) files = [...new Set(batch.posts.filter((p) => p.platform !== 'x').flatMap((p) => p.media_files))];
 
+// Reuse media already uploaded for a draft with the same ref (a re-send only changes text and settings).
+const existing = await api(`/api/posts?project=${encodeURIComponent(project)}`);
+const keys = {};
+for (const p of batch.posts) {
+  const old = existing.find((e) => e.client_ref === p.ref);
+  const media = old ? (typeof old.media === 'string' ? JSON.parse(old.media) : old.media) : [];
+  if (old && media.length === p.media_files.length) p.media_files.forEach((f, i) => { keys[f] ??= media[i].key ?? media[i]; });
+  if (old?.cover_key && p.cover_file) keys[p.cover_file] ??= old.cover_key;
+}
+files = [...new Set([...files, ...batch.posts.filter((p) => x || p.platform !== 'x').map((p) => p.cover_file).filter(Boolean)])].filter((f) => !keys[f]);
+
 const tmp = join(tmpdir(), `dispatch-${week}`);
 await mkdir(tmp, { recursive: true });
-const keys = {};
 for (const f of files) {
   let path = join(ROOT, f);
   let type = f.endsWith('.mp4') ? 'video/mp4' : 'image/jpeg';
@@ -59,10 +69,11 @@ for (const f of files) {
 }
 
 const skipped = x ? [] : batch.posts.filter((p) => p.platform === 'x').map((p) => p.ref);
-const posts = batch.posts.filter((p) => x || p.platform !== 'x').map(({ media_files, ...p }) => ({
+const posts = batch.posts.filter((p) => x || p.platform !== 'x').map(({ media_files, cover_file, ...p }) => ({
   ...p,
   account: p.platform === 'x' ? (x?.id ?? p.account) : ig.id,
   media: media_files.map((f) => keys[f]),
+  ...(cover_file ? { cover: keys[cover_file] } : {}),
 }));
 if (skipped.length) console.log(`  skipped ${skipped.length} X drafts: no X account connected in Dispatch (${skipped.join(', ')})`);
 const out = await api('/api/posts/batch', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ project, batch: batch.batch, posts }) });
