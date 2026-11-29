@@ -5,7 +5,7 @@ Every post, Reel, Story and X post for the week, in order. Times are **your time
 **Two ways to publish, same content:**
 
 - **Dispatch:** `marketing/dispatch/2026-W49.json` has the week as drafts (every caption, file and time). Send it with
-  `node marketing/tools/send-dispatch.mjs 2026-W49`, then review and approve in Dispatch. Dispatch sends alt text and Reel covers, reminds you of stickers and Highlights; the steps marked ✋ stay
+  `node marketing/tools/send-dispatch.mjs 2026-W49`, then review and approve in Dispatch. Dispatch sends alt text and Reel covers, lists stickers and Highlights; the steps marked ✋ stay
   with you (a few minutes a day).
 - **By hand:** everything is in `scamdb-week49.zip`: one folder per day, `copy/` with every post file, `stories/` and `highlights/`.
 
@@ -63,7 +63,7 @@ Got one? Send it to us (link in bio).
 
 **15:00** (09:00 ET) · **Instagram Story with a sticker** · `stories/s49-wed-quiz.png` · Highlight: **Real or scam?**
 - Add a **Poll** sticker over the empty space under B: question “Which is the scam?”, answers “A” / “B”.
-- Dispatch posts the frame; add the sticker in Instagram within 15 minutes (open the Story → Edit). Dispatch reminds you.
+- ✋ You post this one by hand at its time (Instagram doesn’t let apps add stickers): Dispatch shows “post now” with the frame and the sticker.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Real or scam? Two bank alerts
 - Images, in order: `12-02/w49-wed-real-or-scam-bank-01-ig.png`, `12-02/w49-wed-real-or-scam-bank-02-ig.png`
@@ -122,7 +122,7 @@ Got one? Send it to us (link in bio).
 
 **15:00** (09:00 ET) · **Instagram Story with a sticker** · `stories/send-one.png` · Highlight: **Send one**
 - Add a **Link** sticker over the empty space: URL `https://scamdb.dev/report`, text “Send it to scamdb”.
-- Dispatch posts the frame; add the sticker in Instagram within 15 minutes (open the Story → Edit). Dispatch reminds you.
+- ✋ You post this one by hand at its time (Instagram doesn’t let apps add stickers): Dispatch shows “post now” with the frame and the sticker.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Behind scamdb: how the check works (and what it can't do)
 - Images, in order: `12-04/w49-fri-how-the-check-works-01-ig.png`, `12-04/w49-fri-how-the-check-works-02-ig.png`

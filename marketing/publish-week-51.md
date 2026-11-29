@@ -5,7 +5,7 @@ Every post, Reel, Story and X post for the week, in order. Times are **your time
 **Two ways to publish, same content:**
 
 - **Dispatch:** `marketing/dispatch/2026-W51.json` has the week as drafts (every caption, file and time). Send it with
-  `node marketing/tools/send-dispatch.mjs 2026-W51`, then review and approve in Dispatch. Dispatch sends alt text and Reel covers, reminds you of stickers and Highlights; the steps marked ✋ stay
+  `node marketing/tools/send-dispatch.mjs 2026-W51`, then review and approve in Dispatch. Dispatch sends alt text and Reel covers, lists stickers and Highlights; the steps marked ✋ stay
   with you (a few minutes a day).
 - **By hand:** everything is in `scamdb-week51.zip`: one folder per day, `copy/` with every post file, `stories/` and `highlights/`.
 
@@ -61,7 +61,7 @@ Got one, scam or genuine? Send it to us (link in bio).
 
 **15:00** (09:00 ET) · **Instagram Story with a sticker** · `stories/s51-wed-quiz.png` · Highlight: **Real or scam?**
 - Add a **Poll** sticker over the empty space under B: question “Which is the scam?”, answers “A” / “B”.
-- Dispatch posts the frame; add the sticker in Instagram within 15 minutes (open the Story → Edit). Dispatch reminds you.
+- ✋ You post this one by hand at its time (Instagram doesn’t let apps add stickers): Dispatch shows “post now” with the frame and the sticker.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Real or scam?
 - Images, in order: `12-16/w51-wed-real-or-scam-subscription-01-ig.png`, `12-16/w51-wed-real-or-scam-subscription-02-ig.png`
@@ -107,7 +107,7 @@ Got one, scam or genuine? Send it to us (link in bio).
 
 **15:00** (09:00 ET) · **Instagram Story with a sticker** · `stories/send-one.png` · Highlight: **Send one**
 - Add a **Link** sticker over the empty space: URL `https://scamdb.dev/report`, text “Send it to scamdb”.
-- Dispatch posts the frame; add the sticker in Instagram within 15 minutes (open the Story → Edit). Dispatch reminds you.
+- ✋ You post this one by hand at its time (Instagram doesn’t let apps add stickers): Dispatch shows “post now” with the frame and the sticker.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Behind scamdb
 - Images, in order: `12-18/w51-fri-what-scammers-ask-01-ig.png`, `12-18/w51-fri-what-scammers-ask-02-ig.png`

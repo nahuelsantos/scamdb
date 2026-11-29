@@ -68,7 +68,7 @@ for (const w of WEEKS) {
     'Every post, Reel, Story and X post for the week, in order. Times are **your time (Spain)**, US Eastern in brackets.', '',
     '**Two ways to publish, same content:**', '',
     `- **Dispatch:** \`marketing/dispatch/2026-W${w.n}.json\` has the week as drafts (every caption, file and time). Send it with`,
-    '  `node marketing/tools/send-dispatch.mjs 2026-W' + w.n + '`, then review and approve in Dispatch. Dispatch sends alt text and Reel covers, reminds you of stickers and Highlights; the steps marked ✋ stay',
+    '  `node marketing/tools/send-dispatch.mjs 2026-W' + w.n + '`, then review and approve in Dispatch. Dispatch sends alt text and Reel covers, lists stickers and Highlights; the steps marked ✋ stay',
     '  with you (a few minutes a day).',
     `- **By hand:** everything is in \`scamdb-week${w.n}.zip\`: one folder per day, \`copy/\` with every post file, \`stories/\` and \`highlights/\`.`, '',
     '**Every time:** captions are in the `post.md` named (in the zip: `copy/<name>.md`), block **ig** for Instagram. For X, use the text printed',
@@ -96,7 +96,7 @@ for (const w of WEEKS) {
           const stickers = extra === POLL ? [{ frame: 1, type: 'poll', question: 'Which is the scam?', options: ['A', 'B'], note: 'In the empty space under B' }]
             : [{ frame: 1, type: 'link', url: 'https://scamdb.dev/report', text: 'Send it to scamdb', note: 'In the empty space under the text' }];
           L.push(`${when} · **Instagram Story with a sticker** · \`stories/${ref}.png\` · Highlight: **${highlight}**`, `- ${extra}`,
-            '- Dispatch posts the frame; add the sticker in Instagram within 15 minutes (open the Story → Edit). Dispatch reminds you.', '');
+            '- ✋ You post this one by hand at its time (Instagram doesn’t let apps add stickers): Dispatch shows “post now” with the frame and the sticker.', '');
           drafts.push({ ref: `${ref}-${short}`, account: ACCOUNTS.instagram, platform: 'instagram', kind: 'story', scheduled_at: iso(date, time), timezone: 'Europe/Madrid', caption: '', media_files: [file], stickers, highlight, notes: '' });
         }
         continue;
