@@ -120,9 +120,7 @@ Got one? Send it to us (link in bio).
 
 ## Fri Dec 4
 
-**15:00** (09:00 ET) · **Instagram Story with a sticker** · `stories/send-one.png` · Highlight: **Send one**
-- Add a **Link** sticker over the empty space: URL `https://scamdb.dev/report`, text “Send it to scamdb”.
-- ✋ You post this one by hand at its time (Instagram doesn’t let apps add stickers): Dispatch shows “post now” with the frame and the sticker.
+**15:00** (09:00 ET) · **Instagram Story** · `stories/send-one.png` · Dispatch posts it as is. Highlight: **Send one**.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Behind scamdb: how the check works (and what it can't do)
 - Images, in order: `12-04/w49-fri-how-the-check-works-01-ig.png`, `12-04/w49-fri-how-the-check-works-02-ig.png`

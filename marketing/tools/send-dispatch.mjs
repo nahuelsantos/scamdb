@@ -47,7 +47,9 @@ const keys = {};
 for (const p of batch.posts) {
   const old = existing.find((e) => e.client_ref === p.ref);
   const media = old ? (typeof old.media === 'string' ? JSON.parse(old.media) : old.media) : [];
-  if (old && media.length === p.media_files.length) p.media_files.forEach((f, i) => { keys[f] ??= media[i].key ?? media[i]; });
+  // FRESH=<regex>: files matching it are uploaded again (they changed since the last send).
+  const fresh = process.env.FRESH ? new RegExp(process.env.FRESH) : null;
+  if (old && media.length === p.media_files.length) p.media_files.forEach((f, i) => { if (!fresh?.test(f)) keys[f] ??= media[i].key ?? media[i]; });
   if (old?.cover_key && p.cover_file) keys[p.cover_file] ??= old.cover_key;
 }
 files = [...new Set([...files, ...batch.posts.filter((p) => x || p.platform !== 'x').map((p) => p.cover_file).filter(Boolean)])].filter((f) => !keys[f]);
