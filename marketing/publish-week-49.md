@@ -5,7 +5,7 @@ Every post, Reel, Story and X post for the week, in order. Times are **your time
 **Two ways to publish, same content:**
 
 - **Dispatch:** `marketing/dispatch/2026-W49.json` has the week as drafts (every caption, file and time). Send it with
-  `node marketing/tools/send-dispatch.mjs 2026-W49`, then review and approve in Dispatch. Dispatch can’t do the steps marked ✋, so those stay
+  `node marketing/tools/send-dispatch.mjs 2026-W49`, then review and approve in Dispatch. Dispatch sends alt text and Reel covers, reminds you of stickers and Highlights; the steps marked ✋ stay
   with you (a few minutes a day).
 - **By hand:** everything is in `scamdb-week49.zip`: one folder per day, `copy/` with every post file, `stories/` and `highlights/`.
 
@@ -15,11 +15,11 @@ here: it is the Dispatch version, one post with no link (“link in bio” inste
 
 ## Mon Nov 30
 
-**15:00** (09:00 ET) · **Instagram Story** · `stories/s49-mon-theme.png` · Dispatch posts it as is.
+**15:00** (09:00 ET) · **Instagram Story** · `stories/s49-mon-theme.png` · Dispatch posts it as is. Highlight: **Scams**.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Scam of the week: the fake fraud alert
 - Images, in order: `11-30/w49-mon-bank-zelle-01-ig.png`, `11-30/w49-mon-bank-zelle-02-ig.png`, `11-30/w49-mon-bank-zelle-03-ig.png`, `11-30/w49-mon-bank-zelle-04-ig.png`, `11-30/w49-mon-bank-zelle-05-ig.png`
-- Caption: `copy/w49-mon-bank-zelle.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w49-mon-bank-zelle.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 **18:00** (12:00 ET) · **X post with image** · Scam of the week: the fake fraud alert · `11-30/w49-mon-bank-zelle-06-x.png`
 
@@ -34,11 +34,11 @@ Your bank never asks you to move money. Hang up, call the number on your card.
 
 ## Tue Dec 1 · Giving Tuesday
 
-**15:00** (09:00 ET) · **Instagram Story** · `stories/s49-tue-giving.png` · Dispatch posts it as is.
+**15:00** (09:00 ET) · **Instagram Story** · `stories/s49-tue-giving.png` · Dispatch posts it as is. Highlight: **Scams**.
 
 **18:00** (12:00 ET) · **Instagram carousel** · How the trick works: gift cards
 - Images, in order: `12-01/w49-tue-gift-cards-01-ig.png`, `12-01/w49-tue-gift-cards-02-ig.png`
-- Caption: `copy/w49-tue-gift-cards.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w49-tue-gift-cards.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 **18:00** (12:00 ET) · **X video** · Video 8 · `12-01/scamdb-video8-gift-cards.mp4`
 
@@ -57,17 +57,17 @@ Got one? Send it to us (link in bio).
 
 **23:30** (17:30 ET) · **Instagram Reel** · Video 8: Nobody real asks for gift cards
 - Video: `12-01/scamdb-video8-gift-cards.mp4` · Cover: `12-01/video8-cover.png` · Caption: `copy/w49-tue-video8.md` → **ig**
-- ✋ Once it’s live: set the cover (Reel → ⋯ → Edit → Edit cover → add from camera roll), share it to your Story (paper plane → Add to story), and add that Story to its Highlight.
+- Dispatch sets the cover. ✋ Once it’s live: share it to your Story (paper plane → Add to story) and add that Story to the **Scams** Highlight.
 
 ## Wed Dec 2
 
-**15:00** (09:00 ET) · ✋ **Instagram Story, by hand** · `stories/s49-wed-quiz.png`
+**15:00** (09:00 ET) · **Instagram Story with a sticker** · `stories/s49-wed-quiz.png` · Highlight: **Real or scam?**
 - Add a **Poll** sticker over the empty space under B: question “Which is the scam?”, answers “A” / “B”.
-- Not in Dispatch: Instagram doesn’t let apps add stickers.
+- Dispatch posts the frame; add the sticker in Instagram within 15 minutes (open the Story → Edit). Dispatch reminds you.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Real or scam? Two bank alerts
 - Images, in order: `12-02/w49-wed-real-or-scam-bank-01-ig.png`, `12-02/w49-wed-real-or-scam-bank-02-ig.png`
-- Caption: `copy/w49-wed-real-or-scam-bank.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w49-wed-real-or-scam-bank.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 **18:00** (12:00 ET) · **X post with image** · Real or scam? Two bank alerts · `12-02/w49-wed-real-or-scam-bank-03-x.png`
 
@@ -93,11 +93,11 @@ Don’t reply to either. Call the number on your card.
 
 ## Thu Dec 3
 
-**15:00** (09:00 ET) · **Instagram Story** · `stories/s49-thu-answer.png` · Dispatch posts it as is.
+**15:00** (09:00 ET) · **Instagram Story** · `stories/s49-thu-answer.png` · Dispatch posts it as is. Highlight: **Real or scam?**.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Around the world: "move it to a safe account"
 - Images, in order: `12-03/w49-thu-safe-account-01-ig.png`, `12-03/w49-thu-safe-account-02-ig.png`
-- Caption: `copy/w49-thu-safe-account.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w49-thu-safe-account.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 **18:00** (12:00 ET) · **X video** · Video 9 · `12-03/scamdb-video9-safe-account.mp4`
 
@@ -116,17 +116,17 @@ Got one? Send it to us (link in bio).
 
 **23:30** (17:30 ET) · **Instagram Reel** · Video 9: There is no safe account
 - Video: `12-03/scamdb-video9-safe-account.mp4` · Cover: `12-03/video9-cover.png` · Caption: `copy/w49-thu-video9.md` → **ig**
-- ✋ Once it’s live: set the cover (Reel → ⋯ → Edit → Edit cover → add from camera roll), share it to your Story (paper plane → Add to story), and add that Story to its Highlight.
+- Dispatch sets the cover. ✋ Once it’s live: share it to your Story (paper plane → Add to story) and add that Story to the **Scams** Highlight.
 
 ## Fri Dec 4
 
-**15:00** (09:00 ET) · ✋ **Instagram Story, by hand** · `stories/send-one.png`
+**15:00** (09:00 ET) · **Instagram Story with a sticker** · `stories/send-one.png` · Highlight: **Send one**
 - Add a **Link** sticker over the empty space: URL `https://scamdb.dev/report`, text “Send it to scamdb”.
-- Not in Dispatch: Instagram doesn’t let apps add stickers.
+- Dispatch posts the frame; add the sticker in Instagram within 15 minutes (open the Story → Edit). Dispatch reminds you.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Behind scamdb: how the check works (and what it can't do)
 - Images, in order: `12-04/w49-fri-how-the-check-works-01-ig.png`, `12-04/w49-fri-how-the-check-works-02-ig.png`
-- Caption: `copy/w49-fri-how-the-check-works.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w49-fri-how-the-check-works.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 **18:00** (12:00 ET) · **X post with image** · Behind scamdb: how the check works (and what it can't do) · `12-04/w49-fri-how-the-check-works-03-x.png`
 

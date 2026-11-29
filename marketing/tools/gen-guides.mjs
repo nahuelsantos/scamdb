@@ -7,7 +7,7 @@ import { mkdir, rm, writeFile, cp, readdir, readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { WEEKS, HIGHLIGHTS } from './december-plan.mjs';
+import { WEEKS, HIGHLIGHTS, POLL } from './december-plan.mjs';
 
 const ROOT = new URL('../../', import.meta.url).pathname;
 const TMP = '/tmp/claude-0/-home-user-scamdb/eaf12aea-26cd-5497-a943-f7f29d3e432d/scratchpad/guides';
@@ -47,6 +47,16 @@ function xForDispatch(text, { quiz = false } = {}) {
 
 const CAL = [];
 const KIND = { 'ig-post': 'IG post', 'ig-reel': 'IG Reel', 'x-img': 'X image', 'x-vid': 'X video', 'x-text': 'X text', 'x-answer': 'X answer', story: 'IG Story', 'story-manual': 'IG Story ✋' };
+// Holds block approval until the owner releases them in Dispatch.
+const HOLDS = { 'w53-tue-year-in-scamdb': 'Check the numbers against scamdb.dev on the day (scams, countries, languages, sources) before approving.' };
+const storyHighlight = (ref) => /quiz|answer/.test(ref) ? 'Real or scam?' : ref === 'send-one' ? 'Send one' : ref === 's53-thu-new-year' ? 'How it works' : 'Scams';
+const reelHighlight = (v) => (v === 'video6' ? 'Real or scam?' : v === 'video15' ? 'How it works' : 'Scams');
+/** The numbered alt-text list in post.md, one entry per image. */
+function altList(md, n, ref) {
+  const items = md.split(/\n(?=\d+\. )/).map((t) => t.replace(/^\d+\.\s*/, '').replace(/\s+/g, ' ').trim()).filter(Boolean);
+  if (items.length !== n) throw new Error(`${ref}: ${items.length} alt texts for ${n} images`);
+  return items;
+}
 const iso = (date, time) => `${date}T${time}:00+01:00`;
 
 for (const w of WEEKS) {
@@ -58,7 +68,7 @@ for (const w of WEEKS) {
     'Every post, Reel, Story and X post for the week, in order. Times are **your time (Spain)**, US Eastern in brackets.', '',
     '**Two ways to publish, same content:**', '',
     `- **Dispatch:** \`marketing/dispatch/2026-W${w.n}.json\` has the week as drafts (every caption, file and time). Send it with`,
-    '  `node marketing/tools/send-dispatch.mjs 2026-W' + w.n + '`, then review and approve in Dispatch. Dispatch can’t do the steps marked ✋, so those stay',
+    '  `node marketing/tools/send-dispatch.mjs 2026-W' + w.n + '`, then review and approve in Dispatch. Dispatch sends alt text and Reel covers, reminds you of stickers and Highlights; the steps marked ✋ stay',
     '  with you (a few minutes a day).',
     `- **By hand:** everything is in \`scamdb-week${w.n}.zip\`: one folder per day, \`copy/\` with every post file, \`stories/\` and \`highlights/\`.`, '',
     '**Every time:** captions are in the `post.md` named (in the zip: `copy/<name>.md`), block **ig** for Instagram. For X, use the text printed',
@@ -78,11 +88,16 @@ for (const w of WEEKS) {
         const file = join(sdir, '01-s.png');
         await mkdir(join(zipDir, 'stories'), { recursive: true });
         await cp(join(ROOT, file), join(zipDir, 'stories', `${ref}.png`));
+        const highlight = storyHighlight(ref);
         if (kind === 'story') {
-          L.push(`${when} · **Instagram Story** · \`stories/${ref}.png\` · Dispatch posts it as is.`, '');
-          drafts.push({ ref: `${ref}-${short}`, account: ACCOUNTS.instagram, platform: 'instagram', kind: 'story', scheduled_at: iso(date, time), timezone: 'Europe/Madrid', caption: '', media_files: [file], notes: 'Story image, no stickers. Add it to its Highlight afterwards (see the guide).' });
+          L.push(`${when} · **Instagram Story** · \`stories/${ref}.png\` · Dispatch posts it as is. Highlight: **${highlight}**.`, '');
+          drafts.push({ ref: `${ref}-${short}`, account: ACCOUNTS.instagram, platform: 'instagram', kind: 'story', scheduled_at: iso(date, time), timezone: 'Europe/Madrid', caption: '', media_files: [file], highlight, notes: '' });
         } else {
-          L.push(`${when} · ✋ **Instagram Story, by hand** · \`stories/${ref}.png\``, `- ${extra}`, '- Not in Dispatch: Instagram doesn’t let apps add stickers.', '');
+          const stickers = extra === POLL ? [{ frame: 1, type: 'poll', question: 'Which is the scam?', options: ['A', 'B'], note: 'In the empty space under B' }]
+            : [{ frame: 1, type: 'link', url: 'https://scamdb.dev/report', text: 'Send it to scamdb', note: 'In the empty space under the text' }];
+          L.push(`${when} · **Instagram Story with a sticker** · \`stories/${ref}.png\` · Highlight: **${highlight}**`, `- ${extra}`,
+            '- Dispatch posts the frame; add the sticker in Instagram within 15 minutes (open the Story → Edit). Dispatch reminds you.', '');
+          drafts.push({ ref: `${ref}-${short}`, account: ACCOUNTS.instagram, platform: 'instagram', kind: 'story', scheduled_at: iso(date, time), timezone: 'Europe/Madrid', caption: '', media_files: [file], stickers, highlight, notes: '' });
         }
         continue;
       }
@@ -93,8 +108,8 @@ for (const w of WEEKS) {
         for (const f of imgs) await cp(join(p.dir, f), join(dest, `${ref}-${f}`));
         L.push(`${when} · **Instagram ${imgs.length > 1 ? 'carousel' : 'post'}** · ${p.title}`,
           `- Images, in order: ${imgs.map((f) => '`' + `${short}/${ref}-${f}` + '`').join(', ')}`,
-          `- Caption: \`copy/${ref}.md\` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.`, '');
-        drafts.push({ ref: `${ref}-ig`, account: ACCOUNTS.instagram, platform: 'instagram', kind: imgs.length > 1 ? 'carousel' : 'post', scheduled_at: iso(date, time), timezone: 'Europe/Madrid', caption: p.ig, media_files: imgs.map((f) => join('marketing/posts', w.week, ref, f)), notes: `Alt text (add after posting: ⋯ → Edit → Edit alt text):\n${p.igAlt}` });
+          `- Caption: \`copy/${ref}.md\` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).`, '');
+        drafts.push({ ref: `${ref}-ig`, account: ACCOUNTS.instagram, platform: 'instagram', kind: imgs.length > 1 ? 'carousel' : 'post', scheduled_at: iso(date, time), timezone: 'Europe/Madrid', caption: p.ig, media_files: imgs.map((f) => join('marketing/posts', w.week, ref, f)), alt_text: altList(p.igAlt, imgs.length, ref), notes: '', ...(HOLDS[ref] ? { hold: true, hold_reason: HOLDS[ref] } : {}) });
       } else if (kind === 'ig-reel' || kind === 'x-vid') {
         const vdir = join('marketing/videos', extra);
         const mp4 = (await readdir(join(ROOT, vdir))).find((f) => f.endsWith('.mp4'));
@@ -104,8 +119,8 @@ for (const w of WEEKS) {
         if (kind === 'ig-reel') {
           L.push(`${when} · **Instagram Reel** · ${label}: ${p.title.replace(/^Video \d+: /, '').replace(/ \(Reel \+ X video\)$/, '')}`,
             `- Video: \`${short}/${mp4}\` · Cover: \`${short}/${extra}-cover.png\` · Caption: \`copy/${ref}.md\` → **ig**`,
-            '- ✋ Once it’s live: set the cover (Reel → ⋯ → Edit → Edit cover → add from camera roll), share it to your Story (paper plane → Add to story), and add that Story to its Highlight.', '');
-          drafts.push({ ref: `${ref}-reel`, account: ACCOUNTS.instagram, platform: 'instagram', kind: 'reel', scheduled_at: iso(date, time), timezone: 'Europe/Madrid', caption: p.ig, media_files: [join(vdir, mp4)], notes: `${label}. After it posts: set the cover (${vdir}/cover.png), share to Story, add to the Highlight.` });
+            `- Dispatch sets the cover. ✋ Once it’s live: share it to your Story (paper plane → Add to story) and add that Story to the **${reelHighlight(extra)}** Highlight.`, '');
+          drafts.push({ ref: `${ref}-reel`, account: ACCOUNTS.instagram, platform: 'instagram', kind: 'reel', scheduled_at: iso(date, time), timezone: 'Europe/Madrid', caption: p.ig, media_files: [join(vdir, mp4)], cover_file: join(vdir, 'cover.png'), share_to_feed: true, after: [`Share it to your Story and add that Story to the ${reelHighlight(extra)} Highlight`], notes: label });
         } else {
           const xt = xForDispatch(p.x);
           L.push(`${when} · **X video** · ${label} · \`${short}/${mp4}\``, '', '```x', xt, '```', `<sub>${xlen(xt)}/280</sub>`, '');

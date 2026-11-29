@@ -5,7 +5,7 @@ Every post, Reel, Story and X post for the week, in order. Times are **your time
 **Two ways to publish, same content:**
 
 - **Dispatch:** `marketing/dispatch/2026-W51.json` has the week as drafts (every caption, file and time). Send it with
-  `node marketing/tools/send-dispatch.mjs 2026-W51`, then review and approve in Dispatch. Dispatch can’t do the steps marked ✋, so those stay
+  `node marketing/tools/send-dispatch.mjs 2026-W51`, then review and approve in Dispatch. Dispatch sends alt text and Reel covers, reminds you of stickers and Highlights; the steps marked ✋ stay
   with you (a few minutes a day).
 - **By hand:** everything is in `scamdb-week51.zip`: one folder per day, `copy/` with every post file, `stories/` and `highlights/`.
 
@@ -15,11 +15,11 @@ here: it is the Dispatch version, one post with no link (“link in bio” inste
 
 ## Mon Dec 14
 
-**15:00** (09:00 ET) · **Instagram Story** · `stories/s51-mon-theme.png` · Dispatch posts it as is.
+**15:00** (09:00 ET) · **Instagram Story** · `stories/s51-mon-theme.png` · Dispatch posts it as is. Highlight: **Scams**.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Scam of the week
 - Images, in order: `12-14/w51-mon-romance-01-ig.png`, `12-14/w51-mon-romance-02-ig.png`, `12-14/w51-mon-romance-03-ig.png`, `12-14/w51-mon-romance-04-ig.png`, `12-14/w51-mon-romance-05-ig.png`
-- Caption: `copy/w51-mon-romance.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w51-mon-romance.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 **18:00** (12:00 ET) · **X video** · Video 11 · `12-14/scamdb-video11-romance.mp4`
 
@@ -36,13 +36,13 @@ Never send money to someone you haven’t met in person.
 
 **23:30** (17:30 ET) · **Instagram Reel** · Video 11: The online love who needs money
 - Video: `12-14/scamdb-video11-romance.mp4` · Cover: `12-14/video11-cover.png` · Caption: `copy/w51-mon-video11.md` → **ig**
-- ✋ Once it’s live: set the cover (Reel → ⋯ → Edit → Edit cover → add from camera roll), share it to your Story (paper plane → Add to story), and add that Story to its Highlight.
+- Dispatch sets the cover. ✋ Once it’s live: share it to your Story (paper plane → Add to story) and add that Story to the **Scams** Highlight.
 
 ## Tue Dec 15
 
 **18:00** (12:00 ET) · **Instagram carousel** · How the trick works
 - Images, in order: `12-15/w51-tue-the-fee-01-ig.png`, `12-15/w51-tue-the-fee-02-ig.png`
-- Caption: `copy/w51-tue-the-fee.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w51-tue-the-fee.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 **18:00** (12:00 ET) · **X post with image** · How the trick works · `12-15/w51-tue-the-fee-03-x.png`
 
@@ -59,13 +59,13 @@ Got one, scam or genuine? Send it to us (link in bio).
 
 ## Wed Dec 16
 
-**15:00** (09:00 ET) · ✋ **Instagram Story, by hand** · `stories/s51-wed-quiz.png`
+**15:00** (09:00 ET) · **Instagram Story with a sticker** · `stories/s51-wed-quiz.png` · Highlight: **Real or scam?**
 - Add a **Poll** sticker over the empty space under B: question “Which is the scam?”, answers “A” / “B”.
-- Not in Dispatch: Instagram doesn’t let apps add stickers.
+- Dispatch posts the frame; add the sticker in Instagram within 15 minutes (open the Story → Edit). Dispatch reminds you.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Real or scam?
 - Images, in order: `12-16/w51-wed-real-or-scam-subscription-01-ig.png`, `12-16/w51-wed-real-or-scam-subscription-02-ig.png`
-- Caption: `copy/w51-wed-real-or-scam-subscription.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w51-wed-real-or-scam-subscription.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 **18:00** (12:00 ET) · **X video** · Video 6 · `12-16/scamdb-video6-subscription.mp4`
 
@@ -80,15 +80,15 @@ A real reminder tells you something. A scam needs you to act now, through its li
 
 **23:30** (17:30 ET) · **Instagram Reel** · Video 6: Real or scam? Subscriptions
 - Video: `12-16/scamdb-video6-subscription.mp4` · Cover: `12-16/video6-cover.png` · Caption: `copy/w51-wed-video6.md` → **ig**
-- ✋ Once it’s live: set the cover (Reel → ⋯ → Edit → Edit cover → add from camera roll), share it to your Story (paper plane → Add to story), and add that Story to its Highlight.
+- Dispatch sets the cover. ✋ Once it’s live: share it to your Story (paper plane → Add to story) and add that Story to the **Real or scam?** Highlight.
 
 ## Thu Dec 17
 
-**15:00** (09:00 ET) · **Instagram Story** · `stories/s51-thu-answer.png` · Dispatch posts it as is.
+**15:00** (09:00 ET) · **Instagram Story** · `stories/s51-thu-answer.png` · Dispatch posts it as is. Highlight: **Real or scam?**.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Around the world
 - Images, in order: `12-17/w51-thu-charity-world-01-ig.png`, `12-17/w51-thu-charity-world-02-ig.png`
-- Caption: `copy/w51-thu-charity-world.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w51-thu-charity-world.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 **18:00** (12:00 ET) · **X post with image** · Around the world · `12-17/w51-thu-charity-world-03-x.png`
 
@@ -105,13 +105,13 @@ Got one, scam or genuine? Send it to us (link in bio).
 
 ## Fri Dec 18
 
-**15:00** (09:00 ET) · ✋ **Instagram Story, by hand** · `stories/send-one.png`
+**15:00** (09:00 ET) · **Instagram Story with a sticker** · `stories/send-one.png` · Highlight: **Send one**
 - Add a **Link** sticker over the empty space: URL `https://scamdb.dev/report`, text “Send it to scamdb”.
-- Not in Dispatch: Instagram doesn’t let apps add stickers.
+- Dispatch posts the frame; add the sticker in Instagram within 15 minutes (open the Story → Edit). Dispatch reminds you.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Behind scamdb
 - Images, in order: `12-18/w51-fri-what-scammers-ask-01-ig.png`, `12-18/w51-fri-what-scammers-ask-02-ig.png`
-- Caption: `copy/w51-fri-what-scammers-ask.md` → **ig**. ✋ Alt text (same file): Dispatch can’t add it, so once it’s live: ⋯ → Edit → Edit alt text.
+- Caption: `copy/w51-fri-what-scammers-ask.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
 
 **18:00** (12:00 ET) · **X post with image** · Behind scamdb · `12-18/w51-fri-what-scammers-ask-03-x.png`
 
