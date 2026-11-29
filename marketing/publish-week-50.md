@@ -59,9 +59,7 @@ The fix takes ten seconds: call the old number.
 
 ## Wed Dec 9
 
-**15:00** (09:00 ET) · **Instagram Story with a sticker** · `stories/s50-wed-quiz.png` · Highlight: **Real or scam?**
-- Add a **Poll** sticker over the empty space under B: question “Which is the scam?”, answers “A” / “B”.
-- ✋ You post this one by hand at its time (Instagram doesn’t let apps add stickers): Dispatch shows “post now” with the frame and the sticker.
+**15:00** (09:00 ET) · **Instagram Story** · `stories/s50-wed-quiz.png` · Dispatch posts it as is. Highlight: **Real or scam?**.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Real or scam?
 - Images, in order: `12-09/w50-wed-real-or-scam-code-01-ig.png`, `12-09/w50-wed-real-or-scam-code-02-ig.png`
@@ -120,9 +118,7 @@ Got one? Send it to us (link in bio).
 
 ## Fri Dec 11
 
-**15:00** (09:00 ET) · **Instagram Story with a sticker** · `stories/send-one.png` · Highlight: **Send one**
-- Add a **Link** sticker over the empty space: URL `https://scamdb.dev/report`, text “Send it to scamdb”.
-- ✋ You post this one by hand at its time (Instagram doesn’t let apps add stickers): Dispatch shows “post now” with the frame and the sticker.
+**15:00** (09:00 ET) · **Instagram Story** · `stories/send-one.png` · Dispatch posts it as is. Highlight: **Send one**.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Behind scamdb
 - Images, in order: `12-11/w50-fri-genuine-ask-01-ig.png`, `12-11/w50-fri-genuine-ask-02-ig.png`

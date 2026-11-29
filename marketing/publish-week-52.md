@@ -57,9 +57,7 @@ Got one, scam or genuine? Send it to us (link in bio).
 
 ## Wed Dec 23
 
-**15:00** (09:00 ET) · **Instagram Story with a sticker** · `stories/s52-wed-quiz.png` · Highlight: **Real or scam?**
-- Add a **Poll** sticker over the empty space under B: question “Which is the scam?”, answers “A” / “B”.
-- ✋ You post this one by hand at its time (Instagram doesn’t let apps add stickers): Dispatch shows “post now” with the frame and the sticker.
+**15:00** (09:00 ET) · **Instagram Story** · `stories/s52-wed-quiz.png` · Dispatch posts it as is. Highlight: **Real or scam?**.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Real or scam?
 - Images, in order: `12-23/w52-wed-real-or-scam-verification-01-ig.png`, `12-23/w52-wed-real-or-scam-verification-02-ig.png`

@@ -74,7 +74,7 @@ X posts are written to stand alone (no replies needed): the quiz answer is its o
 |  | 18:00 | IG post | `w49-thu-safe-account` |
 |  | 18:00 | X video | Video 9 |
 |  | 23:30 | IG Reel | Video 9 |
-| **Fri Dec 4** | 15:00 | IG Story ✋ | `send-one` |
+| **Fri Dec 4** | 15:00 | IG Story | `send-one` |
 |  | 18:00 | IG post | `w49-fri-how-the-check-works` |
 |  | 18:00 | X image | `w49-fri-how-the-check-works` |
 | **Mon Dec 7** | 15:00 | IG Story | `s50-mon-theme` |
@@ -83,7 +83,7 @@ X posts are written to stand alone (no replies needed): the quiz answer is its o
 | **Tue Dec 8** | 18:00 | IG post | `w50-tue-new-number` |
 |  | 18:00 | X video | Video 5 |
 |  | 23:30 | IG Reel | Video 5 |
-| **Wed Dec 9** | 15:00 | IG Story ✋ | `s50-wed-quiz` |
+| **Wed Dec 9** | 15:00 | IG Story | `s50-wed-quiz` |
 |  | 18:00 | IG post | `w50-wed-real-or-scam-code` |
 |  | 18:00 | X image | `w50-wed-real-or-scam-code` |
 |  | 23:30 | X answer | `w50-wed-real-or-scam-code` |
@@ -91,7 +91,7 @@ X posts are written to stand alone (no replies needed): the quiz answer is its o
 |  | 18:00 | IG post | `w50-thu-parcel-world` |
 |  | 18:00 | X video | Video 10 |
 |  | 23:30 | IG Reel | Video 10 |
-| **Fri Dec 11** | 15:00 | IG Story ✋ | `send-one` |
+| **Fri Dec 11** | 15:00 | IG Story | `send-one` |
 |  | 18:00 | IG post | `w50-fri-genuine-ask` |
 |  | 18:00 | X image | `w50-fri-genuine-ask` |
 | **Mon Dec 14** | 15:00 | IG Story | `s51-mon-theme` |
@@ -100,14 +100,14 @@ X posts are written to stand alone (no replies needed): the quiz answer is its o
 |  | 23:30 | IG Reel | Video 11 |
 | **Tue Dec 15** | 18:00 | IG post | `w51-tue-the-fee` |
 |  | 18:00 | X image | `w51-tue-the-fee` |
-| **Wed Dec 16** | 15:00 | IG Story ✋ | `s51-wed-quiz` |
+| **Wed Dec 16** | 15:00 | IG Story | `s51-wed-quiz` |
 |  | 18:00 | IG post | `w51-wed-real-or-scam-subscription` |
 |  | 18:00 | X video | Video 6 |
 |  | 23:30 | IG Reel | Video 6 |
 | **Thu Dec 17** | 15:00 | IG Story | `s51-thu-answer` |
 |  | 18:00 | IG post | `w51-thu-charity-world` |
 |  | 18:00 | X image | `w51-thu-charity-world` |
-| **Fri Dec 18** | 15:00 | IG Story ✋ | `send-one` |
+| **Fri Dec 18** | 15:00 | IG Story | `send-one` |
 |  | 18:00 | IG post | `w51-fri-what-scammers-ask` |
 |  | 18:00 | X image | `w51-fri-what-scammers-ask` |
 | **Mon Dec 21** | 15:00 | IG Story | `s52-mon-theme` |
@@ -116,7 +116,7 @@ X posts are written to stand alone (no replies needed): the quiz answer is its o
 |  | 23:30 | IG Reel | Video 7 |
 | **Tue Dec 22** | 18:00 | IG post | `w52-tue-secrecy` |
 |  | 18:00 | X image | `w52-tue-secrecy` |
-| **Wed Dec 23** | 15:00 | IG Story ✋ | `s52-wed-quiz` |
+| **Wed Dec 23** | 15:00 | IG Story | `s52-wed-quiz` |
 |  | 18:00 | IG post | `w52-wed-real-or-scam-verification` |
 |  | 18:00 | X image | `w52-wed-real-or-scam-verification` |
 |  | 23:30 | X answer | `w52-wed-real-or-scam-verification` |

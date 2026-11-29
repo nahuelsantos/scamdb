@@ -77,7 +77,7 @@ h2{font-family:var(--display);font-weight:700;letter-spacing:-.03em;line-height:
 .mk-tag{font-family:var(--display);font-weight:700;font-size:64px;margin-bottom:14px}
 .mk-cols{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;flex:1;align-items:start;margin-top:10px}
 .sz-v{padding:150px 90px 120px}.sz-v h1{font-size:118px}.sz-v h2{font-size:92px}.sz-v .mk-sub{font-size:48px}.sz-v .mk-bubble{font-size:50px}.sz-v .mk-note{font-size:56px}.sz-v .mk-cta-main{font-size:96px}.sz-v .mk-vs{grid-template-columns:1fr;gap:36px}.sz-v .mk-vs .mk-bubble{font-size:42px}
-.sz-s{padding:260px 90px 340px}.sz-s .mk-vs{margin-top:28px;gap:24px}.sz-s .mk-vs .mk-bubble{font-size:40px;padding:36px 40px 40px}
+.sz-s{padding:260px 90px 340px}.sz-s .mk-vs{margin-top:28px;gap:24px}.sz-s .mk-vs .mk-bubble{font-size:33px;padding:28px 36px 32px}.sz-s h2{font-size:72px}.sz-s .mk-tag{font-size:52px;margin-bottom:8px}.sz-s .mk-vs{flex:none}
 .mk-bubble.mk-long{font-size:38px;line-height:1.36}.mk-cols .mk-bubble.mk-long{font-size:32px}.sz-x .mk-source{font-size:20px}
 .sz-x .mk-vs .mk-bubble{font-size:32px}.sz-x .mk-vs{margin-top:24px}.sz-x .mk-tag{font-size:48px}
 .mk-cols .mk-bubble{font-size:38px;padding:40px 44px 44px}.mk-cols .mk-note{font-size:44px}.mk-cols .mk-notes{margin-top:40px}
@@ -118,7 +118,7 @@ const SLIDES = {
     ${d.url ? `<div class="mk-cta-url">Full script: ${esc(d.url)}</div>` : ''}<div class="mk-grow"></div>${foot('Check a message: scamdb.dev')}`,
   versus: (d) => `${eyebrow(d.eyebrow ?? 'Real or scam?')}<h2 style="margin-top:22px">${md(d.title)}</h2>
     <div class="mk-vs">${d.pair.map((m, i) => `<div><div class="mk-tag">${'AB'[i]}</div>${bubble(m)}</div>`).join('')}</div>
-    <div class="mk-source">${esc(d.note)}</div><div style="height:24px"></div>${foot(d.footRight ?? 'Answer on the next slide')}`,
+    ${d.ask ? `<div class="mk-hand" style="font-size:60px;margin:4px 0 18px">${md(d.ask)}</div>` : ''}<div class="mk-source">${esc(d.note)}</div><div style="height:24px"></div>${foot(d.footRight ?? 'Answer on the next slide')}`,
   answer: (d) => `${eyebrow(d.eyebrow ?? 'The answer')}<h2 style="margin-top:22px">${md(d.title)}</h2>
     <div style="margin:44px 0 64px 6px"><span class="mk-stamp" data-frame="stamp">${esc(d.stamp)}</span></div>
     <div class="mk-todo" style="margin-top:30px">${d.items.map((t, i) => `<div>${CHECK(820 + i)}<span>${md(t)}</span></div>`).join('')}</div>
