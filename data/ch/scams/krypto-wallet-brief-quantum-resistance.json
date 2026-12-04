@@ -1,0 +1,147 @@
+{
+  "id": "ch/krypto-wallet-brief-quantum-resistance",
+  "country": "ch",
+  "lang": "de",
+  "status": "active",
+  "channels": [
+    "in-person",
+    "online"
+  ],
+  "sender": {
+    "de": "Ein Brief per Post „im Namen“ eines Krypto-Wallet-Anbieters",
+    "fr": "Une lettre par la poste « au nom » d’un fournisseur de portefeuille crypto",
+    "en": "A posted letter “from” a crypto wallet provider"
+  },
+  "name": {
+    "de": "Brief mit QR-Code: dringendes „Quantum Resistance“-Update für Ihr Krypto-Wallet",
+    "fr": "Lettre avec code QR : mise à jour urgente « Quantum Resistance » de votre portefeuille crypto",
+    "en": "Letter with a QR code: an urgent “quantum resistance” update for your crypto wallet"
+  },
+  "how": {
+    "de": "Im Briefkasten liegt ein Brief im Namen eines Krypto-Wallet-Anbieters: Wegen der Einführung einer sogenannten „Quantum Resistance“ sei ein kritisches Sicherheits-Update nötig, bitte bis zu einer Frist den QR-Code scannen. Die Frist liegt mehr als zwei Wochen entfernt, was seriös wirken soll. Die Webseite hinter dem QR-Code sieht professionell aus und die meisten Links führen sogar zum echten Anbieter; nur der Bereich zum „Update“ führt auf eine Seite der Betrüger. Dort sollen Sie Ihre Wiederherstellungsphrase (Seed Phrase) eingeben. Wer sie eingibt, gibt den Betrügern die volle Kontrolle über das Wallet. Die Masche nutzt die Nachrichten über Quantencomputer und neue Verschlüsselung.",
+    "fr": "Dans la boîte aux lettres, une lettre au nom d’un fournisseur de portefeuille crypto : à cause de l’introduction d’une prétendue « Quantum Resistance », une mise à jour de sécurité critique serait nécessaire ; scannez le code QR avant une date limite. Le délai, de plus de deux semaines, doit paraître sérieux. Le site derrière le code QR semble professionnel et la plupart des liens mènent même au vrai fournisseur ; seule la rubrique « mise à jour » mène au site des escrocs. On vous y demande votre phrase de récupération (seed phrase). La saisir donne aux escrocs le contrôle total du portefeuille. L’arnaque profite des nouvelles sur l’informatique quantique et le nouveau chiffrement.",
+    "en": "A letter arrives in the name of a crypto wallet provider: because of the introduction of so-called “quantum resistance”, a critical security update is needed, so scan the QR code before a deadline. The deadline is more than two weeks away, to look trustworthy. The site behind the QR code looks professional and most of its links even go to the real provider; only the “update” section leads to the scammers’ page. There you are asked for your recovery phrase (seed phrase). Typing it in gives the scammers full control of the wallet. The scam rides on the news about quantum computers and new encryption."
+  },
+  "steps": [
+    {
+      "text": {
+        "de": "Brief im Namen eines Wallet-Anbieters: „Quantum Resistance“-Update nötig.",
+        "fr": "Lettre au nom d’un fournisseur : mise à jour « Quantum Resistance » nécessaire.",
+        "en": "Letter from a “wallet provider”: a “quantum resistance” update is needed."
+      },
+      "signal": "impersonation"
+    },
+    {
+      "text": {
+        "de": "QR-Code scannen, Frist in zwei Wochen.",
+        "fr": "Scanner le code QR, délai de deux semaines.",
+        "en": "Scan the QR code, deadline in two weeks."
+      },
+      "signal": "unknown_link"
+    },
+    {
+      "text": {
+        "de": "Die Seite verlangt die Wiederherstellungsphrase.",
+        "fr": "Le site demande la phrase de récupération.",
+        "en": "The site asks for your recovery phrase."
+      },
+      "signal": "asks_for_code"
+    }
+  ],
+  "examples": [
+    {
+      "channel": "in-person",
+      "text": {
+        "de": "Wichtig: Sicherheits-Update für Ihr Wallet. Mit der Einführung der Quantum Resistance ist ein kritisches Update erforderlich. Scannen Sie bis [Datum] den QR-Code und bestätigen Sie Ihre Wiederherstellungsphrase, damit Ihr Wallet weiter funktioniert.",
+        "fr": "Important : mise à jour de sécurité de votre portefeuille. Avec l’introduction de la Quantum Resistance, une mise à jour critique est nécessaire. Scannez le code QR avant le [date] et confirmez votre phrase de récupération pour que votre portefeuille continue de fonctionner.",
+        "en": "Important: security update for your wallet. With the introduction of quantum resistance, a critical update is required. Scan the QR code by [date] and confirm your recovery phrase so your wallet keeps working."
+      },
+      "synthetic": true
+    }
+  ],
+  "phrases": {
+    "de": [
+      "brief krypto wallet quantum resistance update",
+      "qr code scannen sicherheits update wallet",
+      "wiederherstellungsphrase eingeben update",
+      "seed phrase per brief verlangt",
+      "brief von ledger oder trezor mit qr code",
+      "quantencomputer update krypto wallet frist"
+    ],
+    "fr": [
+      "lettre portefeuille crypto quantum resistance",
+      "scanner le code qr mise à jour portefeuille",
+      "saisir la phrase de récupération mise à jour",
+      "seed phrase demandée par courrier",
+      "lettre ledger ou trezor avec code qr",
+      "mise à jour quantique portefeuille crypto délai"
+    ],
+    "en": [
+      "letter crypto wallet quantum resistance update",
+      "scan qr code security update wallet",
+      "enter recovery phrase for update",
+      "seed phrase asked for by letter",
+      "letter from wallet provider with qr code",
+      "quantum computer wallet update deadline"
+    ]
+  },
+  "signals": [
+    "impersonation",
+    "unknown_link",
+    "asks_for_code",
+    "urgency"
+  ],
+  "redFlags": {
+    "de": [
+      "Ein Brief oder eine Nachricht verlangt Ihre Wiederherstellungsphrase.",
+      "Ein „Quantum Resistance“- oder Sicherheits-Update soll über einen QR-Code laufen."
+    ],
+    "fr": [
+      "Une lettre ou un message demande votre phrase de récupération.",
+      "Une mise à jour « Quantum Resistance » ou de sécurité doit passer par un code QR."
+    ],
+    "en": [
+      "A letter or message asks for your recovery phrase.",
+      "A “quantum resistance” or security update has to go through a QR code."
+    ]
+  },
+  "whatToDo": {
+    "de": [
+      "Geben Sie Ihre Wiederherstellungsphrase nie weiter: Kein Anbieter, keine Börse und keine Behörde fragt danach.",
+      "Scannen Sie den QR-Code nicht. Rufen Sie die Seite Ihres Anbieters selbst im Browser auf.",
+      "Phrase schon eingegeben? Erstellen Sie sofort ein neues Wallet mit neuer Phrase und verschieben Sie Ihre Mittel.",
+      "Melden Sie den Brief dem BACS; bei finanziellem Schaden der Polizei."
+    ],
+    "fr": [
+      "Ne communiquez jamais votre phrase de récupération : aucun fournisseur, aucune plateforme et aucune autorité ne la demande.",
+      "Ne scannez pas le code QR. Tapez vous-même l’adresse de votre fournisseur dans le navigateur.",
+      "Phrase déjà saisie ? Créez tout de suite un nouveau portefeuille avec une nouvelle phrase et déplacez vos fonds.",
+      "Signalez la lettre à l’OFCS ; en cas de perte financière, à la police."
+    ],
+    "en": [
+      "Never share your recovery phrase: no provider, exchange or authority will ever ask for it.",
+      "Don’t scan the QR code. Type your provider’s address into the browser yourself.",
+      "Already typed it in? Create a new wallet with a new phrase straight away and move your funds.",
+      "Report the letter to the NCSC (BACS); if you lost money, to the police."
+    ]
+  },
+  "reportTo": [
+    "ch/bacs",
+    "ch/police"
+  ],
+  "sources": [
+    {
+      "title": "Woche 33: Krypto-Wallet-Phishing per Post",
+      "publisher": "Bundesamt für Cybersicherheit BACS",
+      "url": "https://www.bacs.admin.ch/de/26w33-de",
+      "date": "2026-08-18"
+    },
+    {
+      "title": "Scammers Send Physical Phishing Letters to Steal Ledger Wallet Seed Phrases",
+      "publisher": "HackRead",
+      "url": "https://hackread.com/scammers-physical-phishing-letters-ledger-wallet-seed/",
+      "date": "2026-05-17"
+    }
+  ],
+  "updated": "2026-12-04"
+}
