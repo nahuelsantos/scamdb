@@ -9,7 +9,7 @@ export const QUANTUM = [
     { type: 'cover', eyebrow: '<b>Scam alert</b> · the quantum panic', title: '“Urgent quantum\nsecurity update”', sub: 'This week’s encryption news is real. The “update” letters and messages that follow it are not.', icon: 'asks_for_code' },
     { type: 'message', eyebrow: '<b>How it reads</b> · 2 of 4', msg: LETTER, notes: ['Real news as the hook', 'A deadline', 'It wants your recovery phrase'] },
     { type: 'todo', eyebrow: '<b>What to do</b> · 3 of 4', items: ['The NSA and CISA say there is [[no immediate threat]] to today’s encryption.', 'No real company asks for your recovery phrase. Not by letter, QR code, call or website.', 'No “quantum update” needs your seed phrase.', 'Already typed it in? Move your funds to a new wallet with a new phrase, now.'] },
-    { type: 'cta', eyebrow: 'Send us yours · 4 of 4' },
+    { type: 'cta', eyebrow: 'Send us yours · 4 of 4', url: 'scamdb.dev/catalogue/ch/krypto-wallet-brief-quantum-resistance' },
     { type: 'messageX', size: 'x', eyebrow: '<b>Scam alert</b> · the quantum panic', title: 'Nobody needs your recovery phrase', msg: LETTER_X, notes: ['Real news as the hook', 'A deadline', 'It wants your recovery phrase'] },
   ] },
 ];
