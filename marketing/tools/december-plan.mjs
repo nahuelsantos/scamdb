@@ -14,12 +14,14 @@ export const POLL = 'Add a **Poll** sticker over the empty space under B: questi
 export const LINK = 'Add a **Link** sticker over the empty space: URL `https://scamdb.dev/report`, text “Send it to scamdb”.';
 
 export const WEEKS = [
-  { n: 49, week: '2026-12-W49', title: 'Mon Nov 30 – Fri Dec 4 · After the shopping weekend', days: [
+  { n: 49, week: '2026-12-W49', title: 'Mon Nov 30 – Sun Dec 6 · After the shopping weekend (+ the quantum panic)', days: [
     ['2026-11-30', 'Mon Nov 30', [['15:00', 'story', 's49-mon-theme'], ['18:00', 'ig-post', 'w49-mon-bank-zelle'], ['18:00', 'x-img', 'w49-mon-bank-zelle']]],
     ['2026-12-01', 'Tue Dec 1 · Giving Tuesday', [['15:00', 'story', 's49-tue-giving'], ['18:00', 'ig-post', 'w49-tue-gift-cards'], ['18:00', 'x-vid', 'w49-tue-video8', 'video8'], ['23:30', 'ig-reel', 'w49-tue-video8', 'video8']]],
     ['2026-12-02', 'Wed Dec 2', [['15:00', 'story-manual', 's49-wed-quiz', POLL], ['18:00', 'ig-post', 'w49-wed-real-or-scam-bank'], ['18:00', 'x-img', 'w49-wed-real-or-scam-bank'], ['23:30', 'x-answer', 'w49-wed-real-or-scam-bank']]],
     ['2026-12-03', 'Thu Dec 3', [['15:00', 'story', 's49-thu-answer'], ['18:00', 'ig-post', 'w49-thu-safe-account'], ['18:00', 'x-vid', 'w49-thu-video9', 'video9'], ['23:30', 'ig-reel', 'w49-thu-video9', 'video9']]],
     ['2026-12-04', 'Fri Dec 4', [['15:00', 'story', 'send-one'], ['18:00', 'ig-post', 'w49-fri-how-the-check-works'], ['18:00', 'x-img', 'w49-fri-how-the-check-works']]],
+    ['2026-12-05', 'Sat Dec 5 · Quantum panic (added Dec 4)', [['15:00', 'story', 's49-sat-quantum'], ['18:00', 'ig-post', 'w49-sat-quantum-scam'], ['18:00', 'x-img', 'w49-sat-quantum-scam']]],
+    ['2026-12-06', 'Sun Dec 6 · Post-quantum, for developers (added Dec 4)', [['18:00', 'x-vid', 'w49-sun-video16', 'video16'], ['23:30', 'ig-reel', 'w49-sun-video16', 'video16']]],
   ], extra: '**Sunday Dec 6:** review the first two weeks together (`playbook.md` §7). Bring your notes: link taps, shares, saves, Reel watch time, Story poll votes.' },
   { n: 50, week: '2026-12-W50', title: 'Mon Dec 7 – Fri Dec 11 · Deliveries and gifts', days: [
     ['2026-12-07', 'Mon Dec 7', [['15:00', 'story', 's50-mon-theme'], ['18:00', 'ig-post', 'w50-mon-prize'], ['18:00', 'x-img', 'w50-mon-prize']]],

@@ -1,4 +1,4 @@
-# How to publish: Mon Nov 30 – Fri Dec 4 · After the shopping weekend
+# How to publish: Mon Nov 30 – Sun Dec 6 · After the shopping weekend (+ the quantum panic)
 
 Every post, Reel, Story and X post for the week, in order. Times are **your time (Spain)**, US Eastern in brackets.
 
@@ -136,6 +136,48 @@ How scamdb’s check works: paste a message, and it’s compared with 1,199 docu
 Got one, scam or genuine? Send it to us (link in bio).
 ```
 <sub>277/280 · Alt text: in `copy/w49-fri-how-the-check-works.md`</sub>
+
+## Sat Dec 5 · Quantum panic (added Dec 4)
+
+**15:00** (09:00 ET) · **Instagram Story** · `stories/s49-sat-quantum.png` · Dispatch posts it as is. Highlight: **Scams**.
+
+**18:00** (12:00 ET) · **Instagram carousel** · Scam alert: the fake “quantum security update”
+- Images, in order: `12-05/w49-sat-quantum-scam-01-ig.png`, `12-05/w49-sat-quantum-scam-02-ig.png`, `12-05/w49-sat-quantum-scam-03-ig.png`, `12-05/w49-sat-quantum-scam-04-ig.png`
+- Caption: `copy/w49-sat-quantum-scam.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
+
+**18:00** (12:00 ET) · **X post with image** · Scam alert: the fake “quantum security update” · `12-05/w49-sat-quantum-scam-05-x.png`
+
+```x
+This week’s post-quantum news is real. The “urgent quantum security update” that follows it is not.
+
+Fake letters already ask wallet owners to scan a QR code and confirm their recovery phrase.
+
+No real company ever asks for it. No “quantum update” needs it. #PostQuantum
+```
+<sub>275/280 · Alt text: in `copy/w49-sat-quantum-scam.md`</sub>
+
+## Sun Dec 6 · Post-quantum, for developers (added Dec 4)
+
+**18:00** (12:00 ET) · **X video** · Video 16 · `12-06/scamdb-video16-post-quantum-devs.mp4`
+
+```x
+Post-quantum warning, for devs:
+
+- RSA/ECC aren’t broken today
+- Risk: harvest now, decrypt later
+- Inventory RSA/ECDSA/ECDH
+- Enable X25519MLKEM768
+- Plan ML-DSA (FIPS 204)
+
+Everyone else: no “quantum update” needs your seed phrase.
+
+(Voice: AI, made from my own.) #PQC
+```
+<sub>273/280</sub>
+
+**23:30** (17:30 ET) · **Instagram Reel** · Video 16: The post-quantum warning, for developers
+- Video: `12-06/scamdb-video16-post-quantum-devs.mp4` · Cover: `12-06/video16-cover.png` · Caption: `copy/w49-sun-video16.md` → **ig**
+- Dispatch sets the cover. ✋ Once it’s live: share it to your Story (paper plane → Add to story) and add that Story to the **Scams** Highlight.
 
 ## Highlights (by hand, a minute each)
 

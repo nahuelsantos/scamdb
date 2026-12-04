@@ -191,11 +191,42 @@ ${endCard(at(15.6), { t1: 'Happy New Year.', t2: `Send us what you get: <span cl
     captions: shift([[0, 2.7, 'Three rules for 2027.'], [2.7, 5.8, 'One. Never move money to protect it.'], [5.8, 8.8, 'Two. Never read out or forward a code.'], [8.8, 11.9, 'Three. Hang up, and call the number you already know.'], [12.0, 15.5, 'They stop most of the scams we’ve seen this year.'], [15.6, 17.9, 'Happy New Year. And send us what you get.']]) }),
 };
 
+// V16 · The post-quantum warning, for developers (NSA/CISA/ONCD joint statement, Dec 2, 2026). Take B (v16-b.mp3), ~59 s.
+// Sources: The Record (Dec 2, 2026), Federal News Network (Dec 3), NIST FIPS 203/204 (Aug 2024).
+const CODE_CSS = `
+.vt-code{position:absolute;left:70px;right:70px;background:var(--card);border:3px solid var(--ink);border-radius:22px;padding:34px 40px;font-family:var(--mono);font-size:33px;line-height:1.55;opacity:0;animation:fade .4s forwards}
+.vt-code .l{opacity:0;animation:fade .25s forwards;white-space:pre}
+.vt-code .c{color:var(--dim)}.vt-code .k{color:var(--accent-ink)}
+.vt-quote{position:absolute;left:90px;width:900px;font-family:var(--hand);font-size:62px;line-height:1.15;opacity:0;animation:up .4s forwards}
+.vt-quote small{display:block;font-family:var(--mono);font-size:26px;color:var(--dim);margin-top:18px;line-height:1.4}
+`;
+const line = (html, a, cls = '') => `<div class="l ${cls}" style="animation-delay:${a}s">${html}</div>`;
+VIDEOS.video16 = () => ({ file: 'scamdb-video16-post-quantum-devs.mp4', voice: 'v16-b.mp3', len: 59.01, cover: 7.6, css: CODE_CSS, body: `
+${scene(0.1, at(8.2), `${eyebrow('<b>For developers</b> · Dec 2026')}
+${h1(`The post-quantum warning, ${marked('in one minute.', at(5.0))}`, 250, 108)}
+<div class="vt-code" style="top:720px;animation-delay:${at(1.0)}s">${line('<span class="c"># who said it (Dec 2, 2026)</span>', at(1.0))}${line('<span class="k">gov</span>  NSA · CISA · ONCD', at(1.2))}${line('<span class="k">orgs</span> Amazon · Anthropic · Apple', at(2.6))}${line('     Cloudflare · Google · Microsoft', at(2.9))}${line('     OpenAI · Oracle', at(3.2))}${line('<span class="c"># ask: move to post-quantum, faster</span>', at(4.5))}</div>`)}
+${scene(at(8.2), at(18.1), `${eyebrow('<b>What it isn’t</b>')}
+${big(`RSA and ECC: ${marked('not broken', at(12.5))} today.`, 250, at(10.2), 104)}
+<div class="vt-quote" style="top:640px;animation-delay:${at(15.5)}s">“do not present an immediate and widespread threat”<small>Joint statement, NSA · CISA · ONCD, Dec 2, 2026</small></div>`)}
+${scene(at(18.1), at(25.5), `${eyebrow('<b>What it is</b>')}
+${big(`Harvest now, ${marked('decrypt later.', at(19.9))}`, 250, at(19.0), 104)}
+<div class="vt-code" style="top:640px;animation-delay:${at(21.2)}s">${line('<span class="k">today</span>   traffic recorded', at(21.3))}${line('   ↓    stored for years', at(22.4))}${line('<span class="k">later</span>   decrypted by a quantum attack', at(23.5))}</div>
+${src('Why long-lived data (health, finance, identity) moves first.', 1000, at(23.5))}`)}
+${scene(at(25.5), at(53.0), `${eyebrow('<b>For developers</b> · three steps', 150)}
+<div class="vt-code" style="top:230px;animation-delay:${at(25.6)}s">${line('<span class="c"># 1 · inventory</span>', at(27.9))}${line('rsa · ecdsa · ecdh  →', at(28.6))}${line('  tls · ssh · jwt · code signing', at(31.8))}${line(' ', at(36.2))}${line('<span class="c"># 2 · hybrid key exchange</span>', at(36.3))}${line('<span class="k">X25519MLKEM768</span>', at(38.8))}${line('$ openssl s_client \\', at(43.9))}${line('    -connect example.com:443 \\', at(44.2))}${line('    -groups X25519MLKEM768', at(44.5))}${line('<span class="c">  # OpenSSL 3.5+</span>', at(44.8))}${line(' ', at(47.7))}${line('<span class="c"># 3 · signatures next</span>', at(47.8))}${line('<span class="k">ML-DSA</span>  (NIST FIPS 204)', at(50.8))}</div>
+${src('ML-KEM is NIST FIPS 203, ML-DSA is FIPS 204 (both final, Aug 2024). Stopgap for systems that can’t move yet: RSA-3072 (NSA guidance).', 1330, at(46.0))}`)}
+${scene(at(53.0), at(59.1), `${eyebrow('<b>For everyone else</b>')}
+${big(`The next scam is a fake ${marked('“quantum update”.', at(55.6))}`, 250, at(54.7), 100)}
+${hand('Nobody needs your recovery phrase.', 640, at(57.1))}
+${icon(STEP_ICONS.asks_for_code, at(54.8), 340, 'right:90px;top:1000px')}`)}
+${endCard(at(59.1), { t1: 'Building on scamdb?', t2: `Open data + API: <span class="vt-mark" style="animation-delay:${at(59.5)}s">scamdb.dev</span>`, t2at: at(59.3), sub: 'Got a fake “quantum update”? scamdb.dev/report', subAt: at(60.0) })}`,
+  captions: shift([[0, 4.3, 'This week, the NSA, CISA and eight tech companies'], [4.3, 8.1, 'told everyone to speed up the move to post-quantum cryptography.'], [8.3, 13.6, 'First, what it isn’t. RSA and elliptic curves are not broken today.'], [13.8, 17.9, 'In the agencies’ own words: no immediate and widespread threat.'], [18.1, 21.0, 'What it is: harvest now, decrypt later.'], [21.2, 25.3, 'Traffic recorded today could be read once quantum attacks arrive.'], [25.5, 27.7, 'So, for developers.'], [27.8, 31.7, 'One: find where you use RSA and elliptic curves.'], [31.8, 36.0, 'TLS, SSH, JWT signing, code signing.'], [36.2, 42.5, 'Two: turn on hybrid key exchange, X25519 with ML-KEM.'], [42.7, 47.5, 'Recent browsers, OpenSSL 3.5 and Cloudflare already support it.'], [47.7, 52.8, 'Three: plan your signatures next, with NIST’s ML-DSA.'], [53.0, 56.8, 'And for everyone else: the next scam is a fake quantum update.'], [57.0, 59.0, 'Nobody needs your recovery phrase.']]) });
+
 const pick = process.argv.slice(2);
 for (const id of pick.length ? pick : Object.keys(VIDEOS)) {
   const v = VIDEOS[id]();
   const out = `marketing/videos/${id}`;
-  const mp4 = await render({ id, out, file: v.file, voiceFile: `marketing/videos/voice/${v.voice}`, voiceLen: v.len, lead: LEAD, body: v.body, captions: v.captions, css: CSS,
+  const mp4 = await render({ id, out, file: v.file, voiceFile: `marketing/videos/voice/${v.voice}`, voiceLen: v.len, lead: LEAD, body: v.body, captions: v.captions, css: CSS + (v.css ?? ''),
     checks: [1.5, 5, 9, 13, 17, v.len - 1.5].map((s) => +s.toFixed(1)) });
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', String(v.cover), '-i', mp4, '-frames:v', '1', join(ROOT, out, 'cover.png')]);
 }

@@ -20,6 +20,7 @@ export const STORIES = [
   story('2026-12-W49', 's49-wed-quiz', quiz('w49-wed-real-or-scam-bank', true), 903),
   story('2026-12-W49', 's49-thu-answer', answer('w49-wed-real-or-scam-bank'), 904),
 
+  story('2026-12-W49', 's49-sat-quantum', { type: 'tip', size: S, eyebrow: '<b>Quantum panic?</b>', title: 'Nobody needs your [[recovery phrase]].', sub: 'Not for a “quantum update”. Not by letter, QR code or call. This week’s news doesn’t change that.', icon: 'asks_for_code', fs: 104, artStyle: ART }, 905),
   story('2026-12-W50', 's50-mon-theme', theme('Dec 7 – 11', 'Deliveries and gifts: [[“You won!”]]', 'Fake prizes, “Hi Mum, new number”, and the parcel text in 70 countries.', 'parcel'), 911),
   story('2026-12-W50', 's50-wed-quiz', quiz('w50-wed-real-or-scam-code'), 913),
   story('2026-12-W50', 's50-thu-answer', answer('w50-wed-real-or-scam-code'), 914),

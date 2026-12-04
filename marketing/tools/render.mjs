@@ -91,7 +91,7 @@ const label = (m) => m.source
   : `<div class="mk-pill mk-example">An example of how this one reads</div>`;
 const sourceLine = (m, entry) => m.source
   ? `<div class="mk-source">Source: ${esc(m.source.publisher)}, “${esc(m.source.title)}”, ${esc(m.source.date)}. Links and numbers replaced.</div>`
-  : `<div class="mk-source">Written by scamdb from ${esc(entry.sources[0].publisher)} warnings. Not a real message.</div>`;
+  : `<div class="mk-source">Written by scamdb from ${esc(m.writtenFrom ?? `${entry.sources[0].publisher} warnings`)}. Not a real message.</div>`;
 const bubble = (m, cls = "") => `<div class="mk-bubble ${cls} ${m.text.length > 190 ? "mk-long" : ""}" data-frame="bubble">
   ${m.sender || m.channel ? `<div class="mk-sender">${esc(m.sender ?? "")}${m.channel ? `<span>${esc(m.channel)}</span>` : ''}</div>` : ''}
   <div>${md(m.text)}</div>${m.english ? `<div class="mk-orig">${esc(m.english)}</div>` : ''}</div>`;
@@ -100,7 +100,7 @@ const CHECK = (seed) => { const s = sketch(seed); return `<svg viewBox="0 0 56 5
 
 const SLIDES = {
   cover: (d) => `${eyebrow(d.eyebrow)}<h1>${md(d.title)}</h1>${d.sub ? `<div class="mk-sub">${md(d.sub)}</div>` : ''}
-    <div class="mk-grow"></div>${d.icon ? `<div class="mk-art" style="${d.artStyle ?? 'right:40px;bottom:150px;width:430px;height:430px'}">${ICONS[d.icon]}</div>` : ''}
+    <div class="mk-grow"></div>${d.icon ? `<div class="mk-art" style="${d.artStyle ?? 'right:40px;bottom:150px;width:430px;height:430px'}">${ICONS[d.icon] ?? STEP_ICONS[d.icon]}</div>` : ''}
     ${d.stamp ? `<div style="align-self:flex-start;margin:0 0 56px 8px"><span class="mk-stamp" data-frame="stamp">${esc(d.stamp)}</span></div>` : ''}${foot(d.footRight)}`,
   message: (d, e) => `${eyebrow(d.eyebrow)}${d.title ? `<h2 style="margin-top:22px">${md(d.title)}</h2>` : ''}<div style="margin-top:26px">${label(d.msg)}</div>
     ${bubble(d.msg)}${notes(d.notes)}<div class="mk-grow"></div>${sourceLine(d.msg, e)}<div style="height:28px"></div>${foot()}`,
