@@ -6,10 +6,12 @@
 //   node tools/collect.mjs [--where home|cloud] [--only fr-a,fr-b] [--days 3] [--dry-run]
 //
 // Env: SCAMDB_COLLECTOR_TOKEN or SCAMDB_COLLECTOR_TOKEN_FILE (not needed with --dry-run),
-//      SCAMDB_COLLECT_URL (default https://scamdb.dev/v1/collect).
+//      SCAMDB_COLLECT_URL (default https://scamdb.dev/v1/collect),
+//      SCAMDB_NOTIFY_DIR (optional: a folder with discord-webhook and/or resend.env; see lib/notify.js).
 import { readFileSync } from 'node:fs';
 import { parseItems, sourcesFor, candidates, checkRegistry } from '../lib/collect.js';
 import { READERS, readPage } from '../lib/readers.js';
+import { summaryText, notify } from '../lib/notify.js';
 
 const args = process.argv.slice(2);
 const value = (n, d = null) => (args.includes(n) ? args[args.indexOf(n) + 1] : d);
@@ -112,11 +114,14 @@ if (dry) {
 
 const allFailed = health.length > 0 && health.every((h) => !h.ok);
 // Tell scamdb how the run went, for the review page's Runs and Sources tabs. Best effort: a failure here is only logged.
-let reportError = null;
+let reportError = null, notified = [];
 if (!dry) {
   const run = { startedAt, host: process.env.SCAMDB_COLLECTOR_HOST ?? where, ok: !sendError && !allFailed, candidates: found.length, added, known,
     error: sendError ? `sending failed: ${sendError}` : allFailed ? 'every source failed' : null, sources: health };
   try { await postScamdb(`${endpoint.replace(/\/+$/, '')}/run`, run); } catch (e) { reportError = e.message; }
+  // The owner's notification (Discord and/or email), when the machine running this has said where.
+  const subject = run.ok ? `scamdb collector: ${added} new` : 'scamdb collector: run FAILED';
+  notified = await notify(summaryText(run, { settingsNote }), process.env.SCAMDB_NOTIFY_DIR, { subject });
 }
 
 console.log(`scamdb collector (${where}${dry ? ', dry run' : ''}): ${found.length} candidates${dry ? '' : `, ${added} new in the review queue, ${known} already there`}`);
@@ -124,4 +129,5 @@ for (const h of health) console.log(`  ${h.id}: ${h.ok ? `${h.kept} of ${h.total
 if (sendError) console.log(`  sending FAILED: ${sendError}`);
 if (reportError) console.log(`  run summary not stored: ${reportError}`);
 if (settingsNote) console.log(`  ${settingsNote}`);
+for (const n of notified) console.log(`  ${n}`);
 process.exit(sendError || allFailed ? 1 : 0);
