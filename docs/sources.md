@@ -40,6 +40,20 @@ catalogue or the API.
   named firms are not imported as scams, and Mexico's CONDUSEF alerts name the impersonated (legitimate) lenders, so
   they are never listed.
 
+## Notifications after each run
+
+After each run the collector can send the owner a short summary: how many new items reached the review queue,
+which sources failed and why, and a link to the review page. It sends to a Discord channel, by email (Resend), or
+both. Where to send lives on plunder only, in `/etc/scamdb-collector/notify/`, never in this repository:
+
+- `discord-webhook`: one line, the channel's webhook address (`https://discord.com/api/webhooks/...`). Only Discord
+  webhook addresses are accepted, and the message never pings anyone.
+- `resend.env`: `RESEND_API_KEY=...`, `MAIL_FROM=scamdb <collector@a-verified-domain>`, `MAIL_TO=you@example.com`.
+
+With neither file, nothing is sent. A failed notification is logged in the run's output and never fails the run.
+Code: `lib/notify.js` (tests in `tests/unit/notify.test.mjs`); setup: the home-lab runbook
+`docs/runbooks/scamdb-collector.md`.
+
 ## Who can see it
 
 `/review/*` and `/v1/review/*` are behind **Cloudflare Access** (Zero Trust → Access → Applications, "scamdb.dev",
