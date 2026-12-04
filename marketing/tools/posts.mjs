@@ -143,3 +143,7 @@ export const POSTS = [
 // December campaign (marketing/tools/december.mjs): same renderer, posts with images only.
 import { DECEMBER } from './december.mjs';
 POSTS.push(...DECEMBER.filter((p) => p.slides.length));
+
+// The post-quantum warning, Dec 2026 (marketing/tools/quantum.mjs).
+import { QUANTUM } from './quantum.mjs';
+POSTS.push(...QUANTUM);

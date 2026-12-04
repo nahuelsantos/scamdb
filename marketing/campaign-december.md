@@ -77,6 +77,11 @@ X posts are written to stand alone (no replies needed): the quiz answer is its o
 | **Fri Dec 4** | 15:00 | IG Story | `send-one` |
 |  | 18:00 | IG post | `w49-fri-how-the-check-works` |
 |  | 18:00 | X image | `w49-fri-how-the-check-works` |
+| **Sat Dec 5** | 15:00 | IG Story | `s49-sat-quantum` |
+|  | 18:00 | IG post | `w49-sat-quantum-scam` |
+|  | 18:00 | X image | `w49-sat-quantum-scam` |
+| **Sun Dec 6** | 18:00 | X video | Video 16 |
+|  | 23:30 | IG Reel | Video 16 |
 | **Mon Dec 7** | 15:00 | IG Story | `s50-mon-theme` |
 |  | 18:00 | IG post | `w50-mon-prize` |
 |  | 18:00 | X image | `w50-mon-prize` |
