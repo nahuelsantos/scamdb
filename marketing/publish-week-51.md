@@ -1,4 +1,4 @@
-# How to publish: Mon Dec 14 – Fri Dec 18 · Love, giving and fees (+ Redsys, Spain)
+# How to publish: Mon Dec 14 – Fri Dec 18 · Love, giving and fees (+ Redsys, Spain; Australia cyber attacks)
 
 Every post, Reel, Story and X post for the week, in order. Times are **your time (Spain)**, US Eastern in brackets.
 
@@ -98,6 +98,23 @@ A real reminder tells you something. A scam needs you to act now, through its li
 - Dispatch sets the cover. ✋ Once it’s live: share it to your Story (paper plane → Add to story) and add that Story to the **Real or scam?** Highlight.
 
 ## Thu Dec 17
+
+**09:00** (03:00 ET) · **Instagram Story** · `stories/s51-thu-au.png` · Dispatch posts it as is. Highlight: **Scams**.
+
+**09:00** (03:00 ET) · **Instagram carousel** · Australia: outages and breaches, then the “security” calls
+- Images, in order: `12-17/w51-thu-au-bank-calls-01-ig.png`, `12-17/w51-thu-au-bank-calls-02-ig.png`, `12-17/w51-thu-au-bank-calls-03-ig.png`, `12-17/w51-thu-au-bank-calls-04-ig.png`, `12-17/w51-thu-au-bank-calls-05-ig.png`
+- Caption: `copy/w51-thu-au-bank-calls.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
+
+**09:00** (03:00 ET) · **X post with image** · Australia: outages and breaches, then the “security” calls · `12-17/w51-thu-au-bank-calls-06-x.png`
+
+```x
+Outages and breaches in Australia this month: NAB, Woolworths, Australia Post. Then come the “security” calls.
+
+“After the recent attacks, move your money to keep it safe and approve the notification.”
+
+Banks never ask that. Hang up, call the number on your card. #ScamAlert
+```
+<sub>278/280 · Alt text: in `copy/w51-thu-au-bank-calls.md`</sub>
 
 **15:00** (09:00 ET) · **Instagram Story** · `stories/s51-thu-answer.png` · Dispatch posts it as is. Highlight: **Real or scam?**.
 

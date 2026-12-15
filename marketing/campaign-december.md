@@ -112,7 +112,10 @@ X posts are written to stand alone (no replies needed): the quiz answer is its o
 |  | 18:00 | IG post | `w51-wed-real-or-scam-subscription` |
 |  | 18:00 | X video | Video 6 |
 |  | 23:30 | IG Reel | Video 6 |
-| **Thu Dec 17** | 15:00 | IG Story | `s51-thu-answer` |
+| **Thu Dec 17** | 09:00 | IG Story | `s51-thu-au` |
+|  | 09:00 | IG post | `w51-thu-au-bank-calls` |
+|  | 09:00 | X image | `w51-thu-au-bank-calls` |
+|  | 15:00 | IG Story | `s51-thu-answer` |
 |  | 18:00 | IG post | `w51-thu-charity-world` |
 |  | 18:00 | X image | `w51-thu-charity-world` |
 |  | 21:00 | IG Reel | Video 17 |
