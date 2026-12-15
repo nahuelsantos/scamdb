@@ -15,6 +15,7 @@ El ataque es real (hasta 500.000 tarjetas, según Redsys). Pero ahora llegan los
 Ningún banco te pide el CVV ni el código. Cuelga y llama tú al número de tu tarjeta.
 
 Comparte esto con alguien que compre online. ¿Te ha llegado uno? scamdb.dev/report (enlace en la bio).
+Ficha completa: scamdb.dev/catalogue/es/card-breach-alert
 Voz: IA, creada a partir de la mía.
 
 #Redsys #estafas #ciberseguridad #tarjetas

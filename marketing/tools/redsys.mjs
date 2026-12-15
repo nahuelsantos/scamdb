@@ -14,7 +14,7 @@ export const REDSYS = [
     { type: 'message', eyebrow: '<b>El SMS</b> · 2 de 5', msg: SMS, notes: ['Usa una noticia real', 'Un enlace para “comprobar”', 'Luego te pide datos o códigos'] },
     { type: 'message', eyebrow: '<b>La llamada</b> · 3 de 5', msg: CALL, notes: ['Sabe datos de tu tarjeta', 'Ese código no anula: [[autoriza el cargo]]'] },
     { type: 'todo', eyebrow: '<b>Qué hacer</b> · 4 de 5', title: 'Qué hacer', items: ['Ningún banco te pide el [[CVV ni el código SMS]].', 'Llama tú al número de la app o del dorso de la tarjeta y pregunta si está afectada.', 'No pulses enlaces de SMS ni de correos.', '¿Un cargo que no reconoces? Bloquea la tarjeta en la app, pide una nueva y reclama por escrito.'] },
-    { type: 'cta', eyebrow: 'Envíanos el tuyo · 5 de 5' },
+    { type: 'cta', eyebrow: 'Envíanos el tuyo · 5 de 5', url: 'scamdb.dev/catalogue/es/card-breach-alert' },
     { type: 'messageX', size: 'x', eyebrow: '<b>Alerta</b> · tras el ataque a Redsys', title: 'Ningún banco te pide el código', msg: SMS, notes: ['Usa una noticia real', 'Un enlace para “comprobar”', 'Luego te pide datos o códigos'] },
   ] },
 ];
