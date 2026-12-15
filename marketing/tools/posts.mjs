@@ -147,3 +147,7 @@ POSTS.push(...DECEMBER.filter((p) => p.slides.length));
 // The post-quantum warning, Dec 2026 (marketing/tools/quantum.mjs).
 import { QUANTUM } from './quantum.mjs';
 POSTS.push(...QUANTUM);
+
+// Spain: the Redsys breach, Dec 2026 (marketing/tools/redsys.mjs), in Spanish.
+import { REDSYS } from './redsys.mjs';
+POSTS.push(...REDSYS);

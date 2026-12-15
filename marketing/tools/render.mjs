@@ -86,12 +86,18 @@ h2{font-family:var(--display);font-weight:700;letter-spacing:-.03em;line-height:
 const brand = () => `<div class="mk-brand">${LOGO}<span>scamdb</span></div>`;
 const foot = (right = 'scamdb.dev') => `<div class="mk-foot">${brand()}<span>${esc(right)}</span></div>`;
 const eyebrow = (s) => `<div class="mk-eyebrow">${s}</div>`;
+// Built-in labels, per post language (post.lang, default English).
+const T = {
+  en: { example: 'An example of how this one reads', written: (x) => `Written by scamdb from ${x}. Not a real message.`, ctaTitle: 'Got one like this?\nSend it to [[scamdb.dev/report]]', ctaSub: 'Scam or genuine, both help: they teach the check to tell them apart. It takes a minute, and reports stay private.', script: 'Full script:', check: 'Check a message: scamdb.dev' },
+  es: { example: 'Un ejemplo de cómo suele llegar', written: (x) => `Escrito por scamdb a partir de ${x}. No es un mensaje real.`, ctaTitle: '¿Te ha llegado uno?\nEnvíalo a [[scamdb.dev/report]]', ctaSub: 'Estafa o mensaje real, los dos ayudan: enseñan a distinguirlos. Tarda un minuto y es privado.', script: 'Ficha completa:', check: 'Comprueba un mensaje: scamdb.dev' },
+};
+let L = T.en;
 const label = (m) => m.source
   ? `<div class="mk-pill mk-real">${esc(m.source.pill ?? `Real message · quoted by ${m.source.short}`)}</div>`
-  : `<div class="mk-pill mk-example">An example of how this one reads</div>`;
+  : `<div class="mk-pill mk-example">${L.example}</div>`;
 const sourceLine = (m, entry) => m.source
   ? `<div class="mk-source">Source: ${esc(m.source.publisher)}, “${esc(m.source.title)}”, ${esc(m.source.date)}. Links and numbers replaced.</div>`
-  : `<div class="mk-source">Written by scamdb from ${esc(m.writtenFrom ?? `${entry.sources[0].publisher} warnings`)}. Not a real message.</div>`;
+  : `<div class="mk-source">${esc(L.written(m.writtenFrom ?? `${entry.sources[0].publisher} warnings`))}</div>`;
 const bubble = (m, cls = "") => `<div class="mk-bubble ${cls} ${m.text.length > 190 ? "mk-long" : ""}" data-frame="bubble">
   ${m.sender || m.channel ? `<div class="mk-sender">${esc(m.sender ?? "")}${m.channel ? `<span>${esc(m.channel)}</span>` : ''}</div>` : ''}
   <div>${md(m.text)}</div>${m.english ? `<div class="mk-orig">${esc(m.english)}</div>` : ''}</div>`;
@@ -113,9 +119,9 @@ const SLIDES = {
     <div class="mk-todo">${(d.items ?? e.whatToDo.en).map((t, i) => `<div>${CHECK(800 + i)}<span>${md(t)}</span></div>`).join('')}</div>
     <div class="mk-grow"></div>${foot()}`,
   cta: (d) => `${eyebrow(d.eyebrow ?? 'Check it before you tap')}<div class="mk-grow"></div><div class="mk-big-logo">${LOGO}</div>
-    <div class="mk-cta-main" style="margin-top:30px">${md(d.title ?? 'Got one like this?\nSend it to [[scamdb.dev/report]]')}</div>
-    <div class="mk-sub" style="max-width:34ch">${md(d.sub ?? 'Scam or genuine, both help: they teach the check to tell them apart. It takes a minute, and reports stay private.')}</div>
-    ${d.url ? `<div class="mk-cta-url">Full script: ${esc(d.url)}</div>` : ''}<div class="mk-grow"></div>${foot('Check a message: scamdb.dev')}`,
+    <div class="mk-cta-main" style="margin-top:30px">${md(d.title ?? L.ctaTitle)}</div>
+    <div class="mk-sub" style="max-width:34ch">${md(d.sub ?? L.ctaSub)}</div>
+    ${d.url ? `<div class="mk-cta-url">${L.script} ${esc(d.url)}</div>` : ''}<div class="mk-grow"></div>${foot(L.check)}`,
   versus: (d) => `${eyebrow(d.eyebrow ?? 'Real or scam?')}<h2 style="margin-top:22px">${md(d.title)}</h2>
     <div class="mk-vs">${d.pair.map((m, i) => `<div><div class="mk-tag">${'AB'[i]}</div>${bubble(m)}</div>`).join('')}</div>
     ${d.ask ? `<div class="mk-hand" style="font-size:60px;margin:4px 0 18px">${md(d.ask)}</div>` : ''}<div class="mk-source">${esc(d.note)}</div><div style="height:24px"></div>${foot(d.footRight ?? 'Answer on the next slide')}`,
@@ -153,6 +159,7 @@ const browser = await chromium.launch();
 await mkdir(join(ROOT, 'dist/_mk'), { recursive: true });
 let count = 0;
 for (const post of POSTS) {
+  L = T[post.lang ?? 'en'];
   if (only.size && !only.has(post.id)) continue;
   const entry = post.entry ? await import(join(ROOT, 'data', post.entry.split('/')[0], 'scams', `${post.entry.split('/')[1]}.json`), { with: { type: 'json' } }).then((m) => m.default, () => null) : null;
   for (const [i, s] of post.slides.entries()) {
