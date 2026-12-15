@@ -1,0 +1,151 @@
+{
+  "id": "es/card-breach-alert",
+  "country": "es",
+  "lang": "es",
+  "status": "active",
+  "channels": [
+    "sms",
+    "phone",
+    "email"
+  ],
+  "sender": {
+    "es": "“Tu banco”, “Redsys” o un “departamento de seguridad”",
+    "en": "“Your bank”, “Redsys” or a “security department”"
+  },
+  "name": {
+    "es": "“Tu tarjeta está afectada por el ataque a Redsys”: el falso aviso de seguridad",
+    "en": "“Your card was affected by the Redsys attack”: the fake security alert"
+  },
+  "how": {
+    "es": "Tras una filtración de tarjetas que sale en las noticias, como el ataque a Redsys del Black Friday de 2026, te llega un SMS o un correo diciendo que tu tarjeta está entre las afectadas, con un enlace para “comprobarla” o “bloquearla”. La web es una copia de tu banco y te pide la tarjeta, el CVV y el código que te llega por SMS. O te llama un “departamento de seguridad” que sabe tu nombre o los últimos números de la tarjeta, dice que está anulando una compra fraudulenta y te pide que le leas el código. Con ese código autorizan el cargo. Redsys no avisa a particulares: cualquier mensaje en su nombre es falso.",
+    "en": "After a card data breach in the news, such as the attack on Redsys during Black Friday 2026, you get a text or an email saying your card is among those affected, with a link to “check” or “block” it. The site copies your bank and asks for your card, the CVV and the code you receive by SMS. Or a “security department” calls you, knows your name or the last digits of your card, says it is cancelling a fraudulent purchase and asks you to read out the code. That code authorises the charge. Redsys does not contact individuals: any message in its name is fake."
+  },
+  "steps": [
+    {
+      "text": {
+        "es": "Te avisan de que tu tarjeta está afectada por una filtración que salió en las noticias.",
+        "en": "You are told your card was affected by a breach that was in the news."
+      },
+      "signal": "impersonation"
+    },
+    {
+      "text": {
+        "es": "Te meten prisa: hay que bloquearla o anular una compra ya.",
+        "en": "They rush you: it must be blocked, or a purchase cancelled, right now."
+      },
+      "signal": "urgency"
+    },
+    {
+      "text": {
+        "es": "Te mandan un enlace para “comprobar” la tarjeta, o te llaman ellos.",
+        "en": "They send a link to “check” the card, or they call you."
+      },
+      "signal": "unknown_link"
+    },
+    {
+      "text": {
+        "es": "Te piden la tarjeta, el CVV o el código del SMS, y con eso te cobran.",
+        "en": "They ask for the card, the CVV or the SMS code, and use it to charge you."
+      },
+      "signal": "asks_for_code"
+    }
+  ],
+  "examples": [
+    {
+      "text": {
+        "es": "AVISO: Su tarjeta ha sido afectada por la incidencia de seguridad de Redsys. Para evitar cargos no autorizados, compruebe y bloquee su tarjeta aquí: [enlace]",
+        "en": "NOTICE: Your card was affected by the Redsys security incident. To avoid unauthorised charges, check and block your card here: [link]"
+      },
+      "channel": "sms",
+      "synthetic": true
+    },
+    {
+      "text": {
+        "es": "Le llamo del departamento de seguridad de su banco. Su tarjeta terminada en 4821 está entre las afectadas por el ataque a Redsys y estamos anulando una compra fraudulenta. Le va a llegar un código por SMS, léamelo para cancelarla.",
+        "en": "I’m calling from your bank’s security department. Your card ending in 4821 is among those affected by the Redsys attack and we are cancelling a fraudulent purchase. You’ll get a code by SMS; read it to me to cancel it."
+      },
+      "channel": "phone",
+      "synthetic": true
+    }
+  ],
+  "phrases": {
+    "es": [
+      "tarjeta afectada por redsys",
+      "ataque a redsys",
+      "filtracion de redsys",
+      "incidencia de seguridad de redsys",
+      "tarjeta comprometida",
+      "comprobar si mi tarjeta esta afectada",
+      "bloquear la tarjeta desde el enlace",
+      "anulando una operacion fraudulenta",
+      "pidio el codigo para anular la compra"
+    ],
+    "en": [
+      "card affected by the redsys breach",
+      "redsys attack",
+      "card compromised in the breach",
+      "check whether my card is affected",
+      "cancelling a fraudulent purchase",
+      "asked for the code to cancel the purchase"
+    ]
+  },
+  "signals": [
+    "impersonation",
+    "urgency",
+    "unknown_link",
+    "asks_for_code"
+  ],
+  "redFlags": {
+    "es": [
+      "Un mensaje en nombre de Redsys: Redsys no avisa a particulares.",
+      "Un enlace para “comprobar” o “bloquear” la tarjeta.",
+      "Te piden el CVV o el código del SMS: tu banco nunca te los pide.",
+      "Saben tu nombre o los últimos números de la tarjeta: eso no demuestra que sean tu banco."
+    ],
+    "en": [
+      "A message in Redsys’s name: Redsys does not contact individuals.",
+      "A link to “check” or “block” your card.",
+      "They ask for the CVV or the SMS code: your bank never does.",
+      "They know your name or the last digits of your card: that doesn’t prove they are your bank."
+    ]
+  },
+  "whatToDo": {
+    "es": [
+      "No abras el enlace ni des ningún código. Si te llaman, cuelga.",
+      "Llama tú a tu banco al número del dorso de la tarjeta o de la app y pregunta si tu tarjeta está afectada.",
+      "Si ves un cargo que no reconoces, bloquea la tarjeta desde la app, pide una nueva y reclama el cargo.",
+      "Si diste datos o un código, avisa ya a tu banco y denuncia."
+    ],
+    "en": [
+      "Don’t open the link or give any code. If they call, hang up.",
+      "Call your bank yourself on the number on the back of the card or in the app and ask whether your card is affected.",
+      "If you see a charge you don’t recognise, block the card in the app, ask for a new one and dispute the charge.",
+      "If you gave details or a code, tell your bank now and report it."
+    ]
+  },
+  "reportTo": [
+    "es/tu-banco",
+    "es/incibe-017",
+    "es/policia-nacional",
+    "es/banco-de-espana"
+  ],
+  "sources": [
+    {
+      "title": "Ciberataque a Redsys: cómo saber si tu tarjeta está afectada y qué hacer para protegerte",
+      "publisher": "Infobae",
+      "url": "https://www.infobae.com/espana/2026/12/15/ciberataque-a-redsys-como-saber-si-tu-tarjeta-esta-afectada-y-que-hacer-para-protegerte/",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Cómo blindar tu tarjeta tras el ciberataque a Redsys: los pasos que debes seguir para evitar estafas y reclamar cobros indebidos",
+      "publisher": "El Independiente",
+      "url": "https://www.elindependiente.com/sociedad/2026/12/15/como-blindar-tarjeta-ciberataque-redsys/",
+      "date": "2026-12-15"
+    }
+  ],
+  "related": [
+    "es/bank-sms-safe-account"
+  ],
+  "firstSeen": "2026-12",
+  "updated": "2026-12-15"
+}

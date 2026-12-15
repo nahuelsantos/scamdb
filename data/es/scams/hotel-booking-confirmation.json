@@ -6,6 +6,7 @@
   "channels": [
     "whatsapp",
     "email",
+    "online",
     "phone"
   ],
   "sender": {
@@ -17,14 +18,14 @@
     "en": "“Confirm your booking or it will be cancelled”: the fake hotel"
   },
   "how": {
-    "es": "Tienes una reserva y te escribe por WhatsApp o correo “el hotel”. Sabe el nombre del alojamiento, las fechas, tu nombre o el número de reserva. Te dice que hay que confirmar o validar la reserva hoy o se cancelará, y te manda un enlace que te pide los datos de la tarjeta. Que los datos sean correctos no significa que el mensaje sea real.",
-    "en": "You have a booking and “the hotel” writes to you on WhatsApp or by email. It knows the property name, the dates, your name or the booking number. It says you must confirm or validate the booking today or it will be cancelled, and sends a link that asks for your card details. Correct details don’t mean the message is real."
+    "es": "Tienes una reserva y te escribe “el hotel” por WhatsApp, por correo o incluso por el chat de Booking, desde la cuenta real del alojamiento, que los estafadores han robado. Sabe el nombre del alojamiento, las fechas, tu nombre o el número de reserva. Te dice que hubo un error al verificar tu método de pago y que hay que confirmarlo hoy o la reserva se cancelará, y te manda un enlace que te pide los datos de la tarjeta. Que el mensaje llegue por la app de Booking o que los datos sean correctos no significa que sea real.",
+    "en": "You have a booking and “the hotel” writes to you on WhatsApp, by email or even through the Booking.com chat, from the property’s real account, which the scammers have stolen. It knows the property name, the dates, your name or the booking number. It says there was an error verifying your payment method and you must confirm it today or the booking will be cancelled, and sends a link that asks for your card details. A message arriving in the Booking app, or with correct details, doesn’t make it real."
   },
   "steps": [
     {
       "text": {
-        "es": "Te escribe “el hotel” con datos reales de tu reserva.",
-        "en": "“The hotel” writes to you with real details of your booking."
+        "es": "Te escribe “el hotel” con datos reales de tu reserva, a veces por el propio chat de Booking.",
+        "en": "“The hotel” writes to you with real details of your booking, sometimes through the Booking.com chat itself."
       },
       "signal": "impersonation"
     },
@@ -58,6 +59,14 @@
       },
       "channel": "whatsapp",
       "synthetic": true
+    },
+    {
+      "text": {
+        "es": "Estimado huésped, su reserva podría ser cancelada por un error al verificar su método de pago. Verifíquelo a través de este enlace personal: [enlace]. Booking cargará el importe de su reserva y se lo devolverá en un minuto.",
+        "en": "Dear guest, your booking may be cancelled due to an error verifying your payment method. Verify it through this personal link: [link]. Booking will charge the amount of your booking and refund it within a minute."
+      },
+      "channel": "online",
+      "synthetic": true
     }
   ],
   "phrases": {
@@ -67,14 +76,20 @@
       "validar la reserva",
       "se cancelara la reserva",
       "confirmar la tarjeta para la reserva",
-      "mensaje del alojamiento con un enlace"
+      "mensaje del alojamiento con un enlace",
+      "mensaje del hotel en el chat de booking",
+      "error en la verificacion de su metodo de pago",
+      "verificar su metodo de pago a traves de un enlace",
+      "su reserva podria ser cancelada"
     ],
     "en": [
       "hotel asked me to confirm my booking",
       "hotel whatsapp message",
       "booking will be cancelled",
       "confirm my card for the booking",
-      "validate the reservation link"
+      "validate the reservation link",
+      "message from the hotel in the booking chat",
+      "error verifying your payment method"
     ]
   },
   "phrasesTranslated": {
@@ -100,22 +115,28 @@
     "es": [
       "El hotel te escribe por WhatsApp con un enlace para pagar o confirmar.",
       "Amenazan con cancelar la reserva si no actúas ya.",
-      "El número no coincide con el de la web oficial del hotel."
+      "El número no coincide con el de la web oficial del hotel.",
+      "Te piden verificar la tarjeta con un enlace aunque el mensaje llegue por el chat de Booking: Booking nunca pide datos de pago por mensaje.",
+      "Dicen que te cobrarán y te devolverán el dinero “en un minuto” para comprobar la tarjeta."
     ],
     "en": [
       "The hotel writes on WhatsApp with a link to pay or confirm.",
       "They threaten to cancel the booking if you don’t act now.",
-      "The number doesn’t match the one on the hotel’s official website."
+      "The number doesn’t match the one on the hotel’s official website.",
+      "They ask you to verify your card through a link, even inside the Booking.com chat: Booking never asks for payment details by message.",
+      "They say they’ll charge you and refund the money “within a minute” to check the card."
     ]
   },
   "whatToDo": {
     "es": [
       "No abras el enlace. Mira tu reserva en la web o la app donde la hiciste.",
+      "Si el mensaje llega por el chat de Booking, no pagues fuera de la plataforma: llama al servicio de atención de Booking desde la app.",
       "Si dudas, llama al hotel al teléfono de su web oficial, no al del mensaje.",
       "Si diste los datos de la tarjeta, llama ya a tu banco para bloquearla y revisa los movimientos."
     ],
     "en": [
       "Don’t open the link. Check your booking on the website or app you booked with.",
+      "If the message comes through the Booking.com chat, don’t pay outside the platform: contact Booking customer service from the app.",
       "If in doubt, call the hotel on the number from its official website, not the one in the message.",
       "If you entered your card details, call your bank now to block the card and check your transactions."
     ]
@@ -132,7 +153,19 @@
       "publisher": "INCIBE",
       "url": "https://www.incibe.es/ciudadania/avisos/suplantan-hoteles-traves-de-whatsapp-y-otros-medios-para-solicitar-la",
       "date": "2026-07-31"
+    },
+    {
+      "title": "Mensajes falsos de tu hotel en Booking: por qué pueden llegar por el chat oficial y qué no te pedirá nunca la plataforma",
+      "publisher": "WWWhat’s new",
+      "url": "https://wwwhatsnew.com/2026/12/07/mensajes-falsos-hotel-booking-chat-whatsapp-tarjeta/",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Cuidado si recibes un mensaje extraño en nombre de tu hotel a través del chat de Booking",
+      "publisher": "Maldita.es",
+      "url": "https://maldita.es/timo/20240209/booking-chat-hotel-reserva/",
+      "date": "2024-02-09"
     }
   ],
-  "updated": "2026-11-16"
+  "updated": "2026-12-15"
 }

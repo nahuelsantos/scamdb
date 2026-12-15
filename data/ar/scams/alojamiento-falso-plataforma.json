@@ -1,0 +1,136 @@
+{
+  "id": "ar/alojamiento-falso-plataforma",
+  "country": "ar",
+  "lang": "es",
+  "status": "active",
+  "channels": [
+    "online"
+  ],
+  "sender": {
+    "es": "Un “departamento” o “hotel” publicado en Booking, Airbnb u otra app de reservas",
+    "en": "An “apartment” or “hotel” listed on Booking.com, Airbnb or another booking app"
+  },
+  "name": {
+    "es": "El alojamiento que no existe: fotos hechas con IA en la app de reservas",
+    "en": "The place that doesn’t exist: AI-made photos on the booking app"
+  },
+  "how": {
+    "es": "Buscás dónde dormir en un viaje, adentro de Booking, Airbnb o Trip.com, y aparece un departamento divino a buen precio. Las fotos parecen de revista porque están hechas con inteligencia artificial o robadas de otro aviso. Reservás y pagás por adelantado. Cuando llegás, en esa dirección hay otro hotel o nada, nadie atiende y te quedás en la calle. Le pasó a argentinos que viajaban a Europa: que el aviso esté en una app conocida no quiere decir que el lugar exista.",
+    "en": "You look for somewhere to stay on a trip, on Booking.com, Airbnb or Trip.com, and find a lovely apartment at a good price. The photos look like a magazine because they were made with AI or stolen from another listing. You book and pay in advance. When you arrive, there is another hotel or nothing at that address, nobody answers and you are left on the street. It has happened to Argentines travelling to Europe: a listing on a well-known app doesn’t mean the place exists."
+  },
+  "steps": [
+    {
+      "text": {
+        "es": "En la app de reservas aparece un alojamiento lindo y barato, con fotos de revista.",
+        "en": "On the booking app you find a nice, cheap place with magazine-like photos."
+      },
+      "signal": "too_good_to_be_true"
+    },
+    {
+      "text": {
+        "es": "El aviso es nuevo, o tiene muchas opiniones malas que dicen “no existe” o “estafa”.",
+        "en": "The listing is new, or has many bad reviews saying “it doesn’t exist” or “scam”."
+      }
+    },
+    {
+      "text": {
+        "es": "Reservás y pagás todo por adelantado.",
+        "en": "You book and pay everything in advance."
+      },
+      "signal": "money_request"
+    },
+    {
+      "text": {
+        "es": "Llegás y en la dirección no hay nada, o es otro hotel. Nadie contesta ni te devuelve la plata.",
+        "en": "You arrive and there is nothing at the address, or it is another hotel. Nobody answers or refunds you."
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": {
+        "es": "Una estafa. La dirección nos llevó a otro hotel que no corresponde al departamento. No existe. Nunca contestaron y no nos devolvieron la plata.",
+        "en": "A scam. The address took us to another hotel that isn’t the apartment. It doesn’t exist. They never answered and didn’t give us our money back."
+      },
+      "channel": "online",
+      "synthetic": true
+    }
+  ],
+  "phrases": {
+    "es": [
+      "el departamento no existe",
+      "llegamos y no habia nada",
+      "la direccion era de otro hotel",
+      "reserve por booking y no existia",
+      "alojamiento falso en airbnb",
+      "fotos hechas con inteligencia artificial",
+      "me dejaron en la calle",
+      "pague por adelantado y no me devuelven"
+    ],
+    "en": [
+      "the apartment does not exist",
+      "fake listing on booking",
+      "fake airbnb listing",
+      "ai generated photos of the apartment",
+      "the address was another hotel",
+      "left on the street after booking"
+    ]
+  },
+  "signals": [
+    "too_good_to_be_true",
+    "money_request"
+  ],
+  "redFlags": {
+    "es": [
+      "Fotos demasiado perfectas: luces raras, todo impecable, ningún detalle real.",
+      "Aviso de creación nueva, sin historial, o con opiniones que dicen “no existe” o “estafa”.",
+      "Precio muy por debajo de lo que cuestan los alojamientos de la zona.",
+      "La dirección no coincide con lo que ves en el mapa o en Google."
+    ],
+    "en": [
+      "Photos that are too perfect: odd lighting, everything spotless, no real detail.",
+      "A brand-new listing with no history, or reviews saying “it doesn’t exist” or “scam”.",
+      "A price far below what places in the area cost.",
+      "The address doesn’t match what you see on the map or on Google."
+    ]
+  },
+  "whatToDo": {
+    "es": [
+      "Antes de reservar, leé las opiniones más recientes, no solo el puntaje.",
+      "Buscá el edificio en Google Maps y el nombre del alojamiento en Google.",
+      "Si podés, llamá o escribí al alojamiento antes de pagar.",
+      "Pagá siempre dentro de la app: si pagás afuera, perdés la protección de la plataforma.",
+      "Si ya te pasó, reclamale a la plataforma por la app, avisá a tu banco o tarjeta y hacé la denuncia."
+    ],
+    "en": [
+      "Before booking, read the most recent reviews, not just the score.",
+      "Look the building up on Google Maps and the property’s name on Google.",
+      "If you can, call or message the property before paying.",
+      "Always pay inside the app: paying outside it loses the platform’s protection.",
+      "If it already happened, complain to the platform in the app, tell your bank or card issuer, and report it."
+    ]
+  },
+  "reportTo": [
+    "ar/tu-banco",
+    "ar/defensa-consumidor",
+    "ar/ufeci"
+  ],
+  "sources": [
+    {
+      "title": "Estafas en reservas online: alertas por anuncios falsos y phishing en alojamientos",
+      "publisher": "La Capital (Rosario)",
+      "url": "https://www.lacapital.com.ar/turismo/estafas-reservas-online-alertas-anuncios-falsos-y-phishing-alojamientos-n10245780.html",
+      "date": "2026-02-21"
+    },
+    {
+      "title": "Cómo evitar estafas al reservar alojamiento, con la IA jugando en contra",
+      "publisher": "iProfesional",
+      "url": "https://www.iprofesional.com/tecnologia/460956-como-evitar-estafas-al-reservar-alojamiento-con-la-ia-jugando-en-contra",
+      "date": "2026-07-28"
+    }
+  ],
+  "related": [
+    "ar/alquiler-falso"
+  ],
+  "updated": "2026-12-15"
+}
