@@ -32,11 +32,11 @@ export const scene = (inAt, outAt, body, extra = '') => `<div class="vt-scene ${
 /** Something that pops in at `at` (and optionally out at `out`). */
 export const pop = (at, body, style = '', out) => `<div class="vt-pop" style="${style};animation-name:${out ? 'up, fadeout' : 'up'};animation-delay:${at}s${out ? `, ${out}s` : ''}">${body}</div>`;
 export const stamp = (txt, at, style, ink = false) => `<div class="vt-stamp${ink ? ' vt-ink' : ''}" style="${style};animation-delay:${at}s"><svg viewBox="0 0 400 130">${sketch(2501).rect(4, 4, 392, 122, { kind: ink ? 'ink' : 'acc' })}${sketch(2502).rect(14, 14, 372, 102, { kind: ink ? 'thin' : 'acc' })}</svg><b>${esc(txt)}</b></div>`;
-export const endCard = (at, { t1, t2, t2at, sub, subAt }) => scene(at, null, `<div class="vt-end">
+export const endCard = (at, { t1, t2, t2at, sub, subAt, ai = 'Voice: AI-generated from the founder’s own voice' }) => scene(at, null, `<div class="vt-end">
 <div class="vt-logo">${LOGO}</div><div class="vt-t1">${t1}</div>
 ${t2 ? `<div class="vt-t2" style="animation-delay:${t2at}s">${t2}</div>` : ''}
 ${sub ? `<div class="vt-t3" style="animation-delay:${subAt}s">${sub}</div>` : ''}
-<div class="vt-ai">Voice: AI-generated from the founder’s own voice</div></div>`, 'vt-endwrap');
+<div class="vt-ai">${ai}</div></div>`, 'vt-endwrap');
 
 export const CSS = `
 html,body{margin:0;background:var(--paper)}

@@ -1,4 +1,4 @@
-# How to publish: Mon Dec 14 – Fri Dec 18 · Love, giving and fees
+# How to publish: Mon Dec 14 – Fri Dec 18 · Love, giving and fees (+ Redsys, Spain; Australia cyber attacks)
 
 Every post, Reel, Story and X post for the week, in order. Times are **your time (Spain)**, US Eastern in brackets.
 
@@ -59,6 +59,23 @@ Got one, scam or genuine? Send it to us (link in bio).
 
 ## Wed Dec 16
 
+**12:30** (06:30 ET) · **Instagram Story** · `stories/s51-wed-redsys.png` · Dispatch posts it as is. Highlight: **Scams**.
+
+**13:30** (07:30 ET) · **Instagram carousel** · Alerta (España): los falsos avisos tras el ataque a Redsys
+- Images, in order: `12-16/w51-wed-redsys-01-ig.png`, `12-16/w51-wed-redsys-02-ig.png`, `12-16/w51-wed-redsys-03-ig.png`, `12-16/w51-wed-redsys-04-ig.png`, `12-16/w51-wed-redsys-05-ig.png`
+- Caption: `copy/w51-wed-redsys.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
+
+**13:30** (07:30 ET) · **X post with image** · Alerta (España): los falsos avisos tras el ataque a Redsys · `12-16/w51-wed-redsys-06-x.png`
+
+```x
+El ataque a Redsys es real (hasta 500.000 tarjetas, según Redsys). Los avisos que llegan ahora, no.
+
+¿Te llaman para «anular un cargo» y te piden el código SMS? Ese código autoriza el cargo.
+
+Ningún banco te pide el CVV ni el código. Cuelga y llama tú. #Redsys
+```
+<sub>260/280 · Alt text: in `copy/w51-wed-redsys.md`</sub>
+
 **15:00** (09:00 ET) · **Instagram Story** · `stories/s51-wed-quiz.png` · Dispatch posts it as is. Highlight: **Real or scam?**.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Real or scam?
@@ -82,6 +99,23 @@ A real reminder tells you something. A scam needs you to act now, through its li
 
 ## Thu Dec 17
 
+**09:00** (03:00 ET) · **Instagram Story** · `stories/s51-thu-au.png` · Dispatch posts it as is. Highlight: **Scams**.
+
+**09:00** (03:00 ET) · **Instagram carousel** · Australia: outages and breaches, then the “security” calls
+- Images, in order: `12-17/w51-thu-au-bank-calls-01-ig.png`, `12-17/w51-thu-au-bank-calls-02-ig.png`, `12-17/w51-thu-au-bank-calls-03-ig.png`, `12-17/w51-thu-au-bank-calls-04-ig.png`, `12-17/w51-thu-au-bank-calls-05-ig.png`
+- Caption: `copy/w51-thu-au-bank-calls.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
+
+**09:00** (03:00 ET) · **X post with image** · Australia: outages and breaches, then the “security” calls · `12-17/w51-thu-au-bank-calls-06-x.png`
+
+```x
+Outages and breaches in Australia this month: NAB, Woolworths, Australia Post. Then come the “security” calls.
+
+“After the recent attacks, move your money to keep it safe and approve the notification.”
+
+Banks never ask that. Hang up, call the number on your card. #ScamAlert
+```
+<sub>278/280 · Alt text: in `copy/w51-thu-au-bank-calls.md`</sub>
+
 **15:00** (09:00 ET) · **Instagram Story** · `stories/s51-thu-answer.png` · Dispatch posts it as is. Highlight: **Real or scam?**.
 
 **18:00** (12:00 ET) · **Instagram carousel** · Around the world
@@ -100,6 +134,23 @@ Give on the charity’s own website, never through a link or a stranger’s acco
 Got one, scam or genuine? Send it to us (link in bio).
 ```
 <sub>264/280 · Alt text: in `copy/w51-thu-charity-world.md`</sub>
+
+**21:00** (15:00 ET) · **Instagram Reel** · Video 17: los falsos avisos tras el ataque a Redsys (Reel + X video, España, en español)
+- Video: `12-17/scamdb-video17-redsys.mp4` · Cover: `12-17/video17-cover.png` · Caption: `copy/w51-thu-video17.md` → **ig**
+- Dispatch sets the cover. ✋ Once it’s live: share it to your Story (paper plane → Add to story) and add that Story to the **Scams** Highlight.
+
+**21:00** (15:00 ET) · **X video** · Video 17 · `12-17/scamdb-video17-redsys.mp4`
+
+```x
+¿Te ha llegado un aviso de que tu tarjeta está afectada por el ataque a Redsys?
+
+¿Te piden el código SMS para «anular un cargo»? Ese código autoriza el cargo.
+
+Ningún banco te pide el CVV ni el código. Cuelga y llama tú.
+
+(Voz: IA, creada a partir de la mía.) #Redsys
+```
+<sub>267/280</sub>
 
 ## Fri Dec 18
 

@@ -40,7 +40,7 @@ async function readPost(week, id) {
 function xForDispatch(text, { quiz = false } = {}) {
   let t = text.split('\n').filter((l) => !/https?:\/\//.test(l)).join('\n').replace(/\n{3,}/g, '\n\n').trim();
   if (quiz) t = t.replace('Answer in the replies.', 'Answer later today.');
-  if (/link in bio|Send it to us|AI, made from|AI copy/i.test(t)) return t;
+  if (/link in bio|Send it to us|AI, made from|AI copy|Voz: IA|#Redsys/i.test(t)) return t;
   for (const ask of ASK_X) if (xlen(`${t}\n\n${ask}`) <= 280) return `${t}\n\n${ask}`;
   return t;
 }

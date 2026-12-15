@@ -222,6 +222,33 @@ ${icon(STEP_ICONS.asks_for_code, at(54.8), 340, 'right:90px;top:1000px')}`)}
 ${endCard(at(59.1), { t1: 'Building on scamdb?', t2: `Open data + API: <span class="vt-mark" style="animation-delay:${at(59.5)}s">scamdb.dev</span>`, t2at: at(59.3), sub: 'Got a fake “quantum update”? scamdb.dev/report', subAt: at(60.0) })}`,
   captions: shift([[0, 4.3, 'This week, the NSA, CISA and eight tech companies'], [4.3, 8.1, 'told everyone to speed up the move to post-quantum cryptography.'], [8.3, 13.6, 'First, what it isn’t. RSA and elliptic curves are not broken today.'], [13.8, 17.9, 'In the agencies’ own words: no immediate and widespread threat.'], [18.1, 21.0, 'What it is: harvest now, decrypt later.'], [21.2, 25.3, 'Traffic recorded today could be read once quantum attacks arrive.'], [25.5, 27.7, 'So, for developers.'], [27.8, 31.7, 'One: find where you use RSA and elliptic curves.'], [31.8, 36.0, 'TLS, SSH, JWT signing, code signing.'], [36.2, 42.5, 'Two: turn on hybrid key exchange, X25519 with ML-KEM.'], [42.7, 47.5, 'Recent browsers, OpenSSL 3.5 and Cloudflare already support it.'], [47.7, 52.8, 'Three: plan your signatures next, with NIST’s ML-DSA.'], [53.0, 56.8, 'And for everyone else: the next scam is a fake quantum update.'], [57.0, 59.0, 'Nobody needs your recovery phrase.']]) });
 
+// V17 · Spain, in Spanish: the scams after the Redsys breach. Take A (v17-a.mp3), ~35 s.
+// Sources: Infobae and El Independiente (both 2026-12-15). Messages are written by scamdb, labelled as such.
+VIDEOS.video17 = () => { const s2 = at(9.5), s3 = at(16.5); return { file: 'scamdb-video17-redsys.mp4', voice: 'v17-a.mp3', len: 35.42, cover: 3.9, body: `
+${scene(0.1, s2, `${eyebrow('<b>Alerta</b> · España · tras el ataque a Redsys')}
+${h1('“Tu tarjeta está afectada.”', 250, 112)}
+${big(`El ataque ${marked('es real.', at(5.5))}`, 560, at(4.9), 100)}
+${hand('Hasta 500.000 tarjetas, según Redsys.', 720, at(6.1))}
+${src('Infobae y El Independiente, 15 dic. 2026.', 820, at(6.4))}
+${icon(ICONS.card, 0.6, 340, 'right:90px;top:1030px')}`)}
+${scene(s2, s3, `${eyebrow('<b>Pero ahora llegan los estafadores</b>', 150)}
+${pill('Un ejemplo de cómo suele llegar', 220, s2 + 0.1)}
+<svg class="vt-full" viewBox="0 0 ${W} ${H}">${bubble(17101, 90, 320, 900, 420, at(12.2))}</svg>
+<div class="vt-msg" style="left:140px;top:355px;width:800px;font-size:44px"><div class="vt-sender">“Seguridad [banco]” · SMS</div>${words('AVISO: su tarjeta ha sido afectada por la incidencia de seguridad de Redsys.', at(12.3), 0.04, at(12.6))}${num(1, at(12.6))} ${words('Para evitar cargos no autorizados,', at(13.2), 0.04)} ${words('compruebe y bloquee su tarjeta aquí: [enlace]', at(13.6), 0.04, at(14.3))}${num(2, at(14.3))}</div>
+${src('Escrito por scamdb a partir de Infobae y El Independiente. No es un mensaje real.', 820, at(12.8))}`)}
+${scene(s3, at(25.5), `${eyebrow('<b>O la llamada</b>', 150)}
+${pill('Un ejemplo de cómo suele sonar', 220, s3 + 0.1)}
+<svg class="vt-full" viewBox="0 0 ${W} ${H}">${bubble(17102, 90, 320, 900, 360, s3)}</svg>
+<div class="vt-msg" style="left:140px;top:355px;width:800px;font-size:44px"><div class="vt-sender">Número desconocido · llamada</div>${words('Le llamamos por su tarjeta terminada en [número].', at(16.7), 0.04)} ${words('Estamos anulando un cargo sospechoso.', at(17.8), 0.04)} ${words('Léame el código que le acaba de llegar.', at(19.3), 0.04, at(19.5))}</div>
+${big('Ese código no anula nada.', 800, at(21.3), 92)}
+${big(marked('Autoriza el cargo.', at(23.8)), 1030, at(23.5), 92)}`)}
+${scene(at(25.5), at(33.0), `${eyebrow('<b>Qué hacer</b>')}
+${big(`Ningún banco te pide el ${marked('CVV ni el código.', at(27.2))}`, 250, at(25.6), 100)}
+${hand('Cuelga y llama tú al número de tu tarjeta.', 640, at(29.5))}
+${icon(ICONS.phone, at(25.8), 340, 'right:90px;top:1030px')}`)}
+${endCard(at(33.0), { t1: '¿Te ha llegado uno?', t2: `Envíalo: <span class="vt-mark" style="animation-delay:${at(34.3)}s">scamdb.dev/report</span>`, t2at: at(34.0), sub: 'Comprueba un mensaje: scamdb.dev', subAt: at(34.6), ai: 'Voz: IA, creada a partir de la voz del fundador' })}`,
+  captions: shift([[0, 4.3, '¿Te ha llegado un aviso de que tu tarjeta está afectada por el ataque a Redsys?'], [4.8, 9.3, 'El ataque es real: hasta 500.000 tarjetas, según Redsys.'], [9.5, 12.0, 'Pero ahora llegan los estafadores.'], [12.2, 16.4, 'Un SMS con un enlace para comprobar tu tarjeta.'], [16.6, 21.0, 'O una llamada: estamos anulando un cargo, léeme el código.'], [21.3, 25.3, 'Ese código no anula nada. Autoriza el cargo.'], [25.6, 29.2, 'Ningún banco te pide el CVV ni el código.'], [29.4, 32.8, 'Cuelga, y llama tú al número de tu tarjeta.'], [33.0, 35.4, '¿Te ha llegado uno? Envíanoslo.']]) }; };
+
 const pick = process.argv.slice(2);
 for (const id of pick.length ? pick : Object.keys(VIDEOS)) {
   const v = VIDEOS[id]();

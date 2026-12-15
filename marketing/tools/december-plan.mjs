@@ -30,11 +30,11 @@ export const WEEKS = [
     ['2026-12-10', 'Thu Dec 10', [['15:00', 'story', 's50-thu-answer'], ['18:00', 'ig-post', 'w50-thu-parcel-world'], ['18:00', 'x-vid', 'w50-thu-video10', 'video10'], ['23:30', 'ig-reel', 'w50-thu-video10', 'video10']]],
     ['2026-12-11', 'Fri Dec 11', [['15:00', 'story', 'send-one'], ['18:00', 'ig-post', 'w50-fri-genuine-ask'], ['18:00', 'x-img', 'w50-fri-genuine-ask']]],
   ] },
-  { n: 51, week: '2026-12-W51', title: 'Mon Dec 14 – Fri Dec 18 · Love, giving and fees', days: [
+  { n: 51, week: '2026-12-W51', title: 'Mon Dec 14 – Fri Dec 18 · Love, giving and fees (+ Redsys, Spain; Australia cyber attacks)', days: [
     ['2026-12-14', 'Mon Dec 14', [['15:00', 'story', 's51-mon-theme'], ['18:00', 'ig-post', 'w51-mon-romance'], ['18:00', 'x-vid', 'w51-mon-video11', 'video11'], ['23:30', 'ig-reel', 'w51-mon-video11', 'video11']]],
     ['2026-12-15', 'Tue Dec 15', [['18:00', 'ig-post', 'w51-tue-the-fee'], ['18:00', 'x-img', 'w51-tue-the-fee']]],
-    ['2026-12-16', 'Wed Dec 16', [['15:00', 'story', 's51-wed-quiz'], ['18:00', 'ig-post', 'w51-wed-real-or-scam-subscription'], ['18:00', 'x-vid', 'w51-wed-video6', 'video6'], ['23:30', 'ig-reel', 'w51-wed-video6', 'video6']]],
-    ['2026-12-17', 'Thu Dec 17', [['15:00', 'story', 's51-thu-answer'], ['18:00', 'ig-post', 'w51-thu-charity-world'], ['18:00', 'x-img', 'w51-thu-charity-world']]],
+    ['2026-12-16', 'Wed Dec 16', [['12:30', 'story', 's51-wed-redsys'], ['13:30', 'ig-post', 'w51-wed-redsys'], ['13:30', 'x-img', 'w51-wed-redsys'], ['15:00', 'story', 's51-wed-quiz'], ['18:00', 'ig-post', 'w51-wed-real-or-scam-subscription'], ['18:00', 'x-vid', 'w51-wed-video6', 'video6'], ['23:30', 'ig-reel', 'w51-wed-video6', 'video6']]],
+    ['2026-12-17', 'Thu Dec 17', [['09:00', 'story', 's51-thu-au'], ['09:00', 'ig-post', 'w51-thu-au-bank-calls'], ['09:00', 'x-img', 'w51-thu-au-bank-calls'], ['15:00', 'story', 's51-thu-answer'], ['18:00', 'ig-post', 'w51-thu-charity-world'], ['18:00', 'x-img', 'w51-thu-charity-world'], ['21:00', 'ig-reel', 'w51-thu-video17', 'video17'], ['21:00', 'x-vid', 'w51-thu-video17', 'video17']]],
     ['2026-12-18', 'Fri Dec 18', [['15:00', 'story', 'send-one'], ['18:00', 'ig-post', 'w51-fri-what-scammers-ask'], ['18:00', 'x-img', 'w51-fri-what-scammers-ask']]],
   ] },
   { n: 52, week: '2026-12-W52', title: 'Mon Dec 21 – Sat Dec 26 · Christmas and Boxing Day', days: [

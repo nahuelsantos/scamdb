@@ -27,6 +27,8 @@ export const STORIES = [
 
   story('2026-12-W51', 's51-mon-theme', theme('Dec 14 – 18', 'Love, giving and [[fees]]', 'Lonely holidays, charity appeals, and “pay a little to get a lot”.', 'heart'), 921),
   story('2026-12-W51', 's51-wed-quiz', quiz('w51-wed-real-or-scam-subscription'), 923),
+  story('2026-12-W51', 's51-wed-redsys', { type: 'tip', size: S, lang: 'es', eyebrow: '<b>Tras el ataque a Redsys</b>', title: 'Ningún banco te pide el [[código SMS]].', sub: 'Ni para “anular un cargo”. Cuelga y llama tú al número de tu tarjeta.', icon: 'asks_for_code', fs: 104, artStyle: ART, foot: 'es' }, 925),
+  story('2026-12-W51', 's51-thu-au', { type: 'tip', size: S, eyebrow: '<b>Australia</b> · after the cyber attacks', title: 'An outage or a breach in the news? [[Hang up]] on the call that follows.', sub: 'Banks never ask you to move money to keep it safe. Call the number on your card.', icon: 'phone', fs: 96, artStyle: ART }, 926),
   story('2026-12-W51', 's51-thu-answer', answer('w51-wed-real-or-scam-subscription'), 924),
 
   story('2026-12-W52', 's52-mon-theme', theme('Dec 21 – 26', 'Christmas week: [[pick a family code word]]', 'Threats in the cold, secrets, codes, and Boxing Day sales.', 'family'), 931),

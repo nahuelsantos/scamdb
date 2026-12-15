@@ -105,13 +105,21 @@ X posts are written to stand alone (no replies needed): the quiz answer is its o
 |  | 23:30 | IG Reel | Video 11 |
 | **Tue Dec 15** | 18:00 | IG post | `w51-tue-the-fee` |
 |  | 18:00 | X image | `w51-tue-the-fee` |
-| **Wed Dec 16** | 15:00 | IG Story | `s51-wed-quiz` |
+| **Wed Dec 16** | 12:30 | IG Story | `s51-wed-redsys` |
+|  | 13:30 | IG post | `w51-wed-redsys` |
+|  | 13:30 | X image | `w51-wed-redsys` |
+|  | 15:00 | IG Story | `s51-wed-quiz` |
 |  | 18:00 | IG post | `w51-wed-real-or-scam-subscription` |
 |  | 18:00 | X video | Video 6 |
 |  | 23:30 | IG Reel | Video 6 |
-| **Thu Dec 17** | 15:00 | IG Story | `s51-thu-answer` |
+| **Thu Dec 17** | 09:00 | IG Story | `s51-thu-au` |
+|  | 09:00 | IG post | `w51-thu-au-bank-calls` |
+|  | 09:00 | X image | `w51-thu-au-bank-calls` |
+|  | 15:00 | IG Story | `s51-thu-answer` |
 |  | 18:00 | IG post | `w51-thu-charity-world` |
 |  | 18:00 | X image | `w51-thu-charity-world` |
+|  | 21:00 | IG Reel | Video 17 |
+|  | 21:00 | X video | Video 17 |
 | **Fri Dec 18** | 15:00 | IG Story | `send-one` |
 |  | 18:00 | IG post | `w51-fri-what-scammers-ask` |
 |  | 18:00 | X image | `w51-fri-what-scammers-ask` |
