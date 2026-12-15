@@ -1,0 +1,139 @@
+{
+  "id": "es/fake-bank-app-update",
+  "country": "es",
+  "lang": "es",
+  "status": "active",
+  "channels": [
+    "sms",
+    "email",
+    "whatsapp"
+  ],
+  "sender": {
+    "es": "“Tu banco”",
+    "en": "“Your bank”"
+  },
+  "name": {
+    "es": "“Actualiza la app de tu banco”: la aplicación falsa que te roba",
+    "en": "“Update your bank’s app”: the fake app that robs you"
+  },
+  "how": {
+    "es": "Te llega un SMS, un correo o un WhatsApp, supuestamente de tu banco, que te pide actualizar su aplicación o instalar una nueva “por seguridad”, con un enlace. El enlace lleva a una página que imita a Google Play y descarga una app falsa con el logo de tu banco. Al instalarla te pide permisos (accesibilidad, leer SMS, instalar apps de origen desconocido) y desde ese momento los delincuentes ven lo que escribes, se quedan con tus claves, leen los códigos que te manda el banco por SMS y hacen transferencias. Pasa sobre todo en Android. Los delincuentes alquilan estas apps falsas ya hechas y eligen qué banco imitar.",
+    "en": "You get a text, an email or a WhatsApp message, supposedly from your bank, asking you to update its app or install a new one “for security”, with a link. The link opens a page that copies Google Play and downloads a fake app with your bank’s logo. When installed it asks for permissions (accessibility, reading SMS, installing apps from unknown sources), and from then on the criminals see what you type, take your passwords, read the codes your bank sends by SMS and make transfers. It happens mostly on Android. Criminals rent these ready-made fake apps and choose which bank to copy."
+  },
+  "steps": [
+    {
+      "text": {
+        "es": "“Tu banco” te pide por SMS o correo que actualices o instales su app.",
+        "en": "“Your bank” asks you by text or email to update or install its app."
+      },
+      "signal": "impersonation"
+    },
+    {
+      "text": {
+        "es": "El enlace lleva a una página que parece Google Play, pero no lo es.",
+        "en": "The link opens a page that looks like Google Play, but isn’t."
+      },
+      "signal": "unknown_link"
+    },
+    {
+      "text": {
+        "es": "La app te pide permisos de accesibilidad, leer SMS o instalar apps desconocidas.",
+        "en": "The app asks for accessibility permissions, to read SMS or to install unknown apps."
+      },
+      "signal": "remote_access"
+    },
+    {
+      "text": {
+        "es": "Con tus claves y los códigos del SMS, vacían tu cuenta.",
+        "en": "With your passwords and the SMS codes, they empty your account."
+      },
+      "signal": "asks_for_code"
+    }
+  ],
+  "examples": [
+    {
+      "text": {
+        "es": "Estimado cliente, su aplicación de banca móvil está obsoleta y será desactivada en 24 horas. Descargue la nueva versión segura aquí: [enlace]",
+        "en": "Dear customer, your mobile banking app is out of date and will be deactivated in 24 hours. Download the new secure version here: [link]"
+      },
+      "channel": "sms",
+      "synthetic": true
+    }
+  ],
+  "phrases": {
+    "es": [
+      "actualizar la aplicacion del banco",
+      "descargue la nueva version de la app",
+      "aplicacion de banca movil obsoleta",
+      "instalar la app del banco por un enlace",
+      "permitir instalar aplicaciones de origen desconocido",
+      "la app me pide permisos de accesibilidad",
+      "instale una app falsa del banco"
+    ],
+    "en": [
+      "update my banking app from a link",
+      "download the new version of the bank app",
+      "install apps from unknown sources",
+      "the app asked for accessibility permission",
+      "fake bank app installed"
+    ]
+  },
+  "signals": [
+    "impersonation",
+    "unknown_link",
+    "remote_access",
+    "asks_for_code"
+  ],
+  "redFlags": {
+    "es": [
+      "Un SMS o correo con un enlace para instalar o actualizar la app de tu banco.",
+      "El móvil te avisa de que vas a instalar una app de “origen desconocido”.",
+      "La app pide permisos de accesibilidad o para leer tus SMS.",
+      "La “tienda” a la que llegas no es la app de Google Play ni la App Store de tu móvil."
+    ],
+    "en": [
+      "A text or email with a link to install or update your bank’s app.",
+      "Your phone warns you are installing an app from an “unknown source”.",
+      "The app asks for accessibility permissions or to read your SMS.",
+      "The “store” you land on isn’t the Google Play or App Store app on your phone."
+    ]
+  },
+  "whatToDo": {
+    "es": [
+      "No abras el enlace. Las apps del banco solo se instalan y actualizan desde Google Play o la App Store, buscándolas tú.",
+      "Si ya la instalaste, pon el móvil en modo avión, llama a tu banco desde otro teléfono y bloquea el acceso.",
+      "Desinstala la app, revisa los permisos de accesibilidad y pasa un antivirus; si no puedes, restaura el móvil.",
+      "Cambia tus claves desde un dispositivo limpio y denuncia."
+    ],
+    "en": [
+      "Don’t open the link. Bank apps are only installed and updated from Google Play or the App Store, searching for them yourself.",
+      "If you already installed it, put the phone in airplane mode, call your bank from another phone and block access.",
+      "Uninstall the app, check accessibility permissions and run an antivirus; if you can’t, reset the phone.",
+      "Change your passwords from a clean device and report it."
+    ]
+  },
+  "reportTo": [
+    "es/tu-banco",
+    "es/incibe-017",
+    "es/policia-nacional",
+    "es/guardia-civil"
+  ],
+  "sources": [
+    {
+      "title": "Alertan del fraude de instalar una app a través de un enlace enviado por SMS o mensaje de WhatsApp",
+      "publisher": "Maldita.es",
+      "url": "https://maldita.es/desinfo/20260317/alertan-del-fraude-de-instalar-una-app-a-traves-de-un-enlace-enviado-por-sms-o-mensaje-de-whatsapp/",
+      "date": "2026-03-17"
+    },
+    {
+      "title": "Identificados SMS fraudulentos que suplantan al BBVA para descargar malware en el dispositivo del usuario",
+      "publisher": "INCIBE",
+      "url": "https://www.incibe.es/ciudadania/avisos/identificados-sms-fraudulentos-que-suplantan-al-bbva-para-descargar",
+      "date": "2022-06-17"
+    }
+  ],
+  "related": [
+    "es/bank-sms-safe-account"
+  ],
+  "updated": "2026-12-15"
+}
