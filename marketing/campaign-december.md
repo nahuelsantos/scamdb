@@ -123,13 +123,20 @@ X posts are written to stand alone (no replies needed): the quiz answer is its o
 | **Fri Dec 18** | 15:00 | IG Story | `send-one` |
 |  | 18:00 | IG post | `w51-fri-what-scammers-ask` |
 |  | 18:00 | X image | `w51-fri-what-scammers-ask` |
-| **Mon Dec 21** | 15:00 | IG Story | `s52-mon-theme` |
+| **Mon Dec 21** | 13:30 | IG post | `w52-mon-fake-bank-app` |
+|  | 13:30 | X image | `w52-mon-fake-bank-app` |
+|  | 15:00 | IG Story | `s52-mon-theme` |
 |  | 18:00 | IG post | `w52-mon-utility` |
 |  | 18:00 | X video | Video 7 |
 |  | 23:30 | IG Reel | Video 7 |
-| **Tue Dec 22** | 18:00 | IG post | `w52-tue-secrecy` |
+| **Tue Dec 22** | 12:30 | IG Story | `s52-tue-holiday` |
+|  | 13:30 | IG post | `w52-tue-fake-holiday-listing` |
+|  | 13:30 | X image | `w52-tue-fake-holiday-listing` |
+|  | 18:00 | IG post | `w52-tue-secrecy` |
 |  | 18:00 | X image | `w52-tue-secrecy` |
-| **Wed Dec 23** | 15:00 | IG Story | `s52-wed-quiz` |
+| **Wed Dec 23** | 13:30 | IG post | `w52-wed-booking-chat` |
+|  | 13:30 | X image | `w52-wed-booking-chat` |
+|  | 15:00 | IG Story | `s52-wed-quiz` |
 |  | 18:00 | IG post | `w52-wed-real-or-scam-verification` |
 |  | 18:00 | X image | `w52-wed-real-or-scam-verification` |
 |  | 23:30 | X answer | `w52-wed-real-or-scam-verification` |

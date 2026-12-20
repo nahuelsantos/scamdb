@@ -155,3 +155,7 @@ POSTS.push(...REDSYS);
 // Australia: the Dec 2026 cyber-attack wave (marketing/tools/australia.mjs).
 import { AUSTRALIA } from './australia.mjs';
 POSTS.push(...AUSTRALIA);
+
+// Spain, Dec 2026: three new catalogue entries (marketing/tools/spain-dec.mjs), in Spanish.
+import { SPAIN_DEC } from './spain-dec.mjs';
+POSTS.push(...SPAIN_DEC);

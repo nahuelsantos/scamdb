@@ -37,10 +37,10 @@ export const WEEKS = [
     ['2026-12-17', 'Thu Dec 17', [['09:00', 'story', 's51-thu-au'], ['09:00', 'ig-post', 'w51-thu-au-bank-calls'], ['09:00', 'x-img', 'w51-thu-au-bank-calls'], ['15:00', 'story', 's51-thu-answer'], ['18:00', 'ig-post', 'w51-thu-charity-world'], ['18:00', 'x-img', 'w51-thu-charity-world'], ['21:00', 'ig-reel', 'w51-thu-video17', 'video17'], ['21:00', 'x-vid', 'w51-thu-video17', 'video17']]],
     ['2026-12-18', 'Fri Dec 18', [['15:00', 'story', 'send-one'], ['18:00', 'ig-post', 'w51-fri-what-scammers-ask'], ['18:00', 'x-img', 'w51-fri-what-scammers-ask']]],
   ] },
-  { n: 52, week: '2026-12-W52', title: 'Mon Dec 21 – Sat Dec 26 · Christmas and Boxing Day', days: [
-    ['2026-12-21', 'Mon Dec 21', [['15:00', 'story', 's52-mon-theme'], ['18:00', 'ig-post', 'w52-mon-utility'], ['18:00', 'x-vid', 'w52-mon-video7', 'video7'], ['23:30', 'ig-reel', 'w52-mon-video7', 'video7']]],
-    ['2026-12-22', 'Tue Dec 22', [['18:00', 'ig-post', 'w52-tue-secrecy'], ['18:00', 'x-img', 'w52-tue-secrecy']]],
-    ['2026-12-23', 'Wed Dec 23', [['15:00', 'story', 's52-wed-quiz'], ['18:00', 'ig-post', 'w52-wed-real-or-scam-verification'], ['18:00', 'x-img', 'w52-wed-real-or-scam-verification'], ['23:30', 'x-answer', 'w52-wed-real-or-scam-verification']]],
+  { n: 52, week: '2026-12-W52', title: 'Mon Dec 21 – Sat Dec 26 · Christmas and Boxing Day (+ three Spain alerts)', days: [
+    ['2026-12-21', 'Mon Dec 21', [['13:30', 'ig-post', 'w52-mon-fake-bank-app'], ['13:30', 'x-img', 'w52-mon-fake-bank-app'], ['15:00', 'story', 's52-mon-theme'], ['18:00', 'ig-post', 'w52-mon-utility'], ['18:00', 'x-vid', 'w52-mon-video7', 'video7'], ['23:30', 'ig-reel', 'w52-mon-video7', 'video7']]],
+    ['2026-12-22', 'Tue Dec 22', [['12:30', 'story', 's52-tue-holiday'], ['13:30', 'ig-post', 'w52-tue-fake-holiday-listing'], ['13:30', 'x-img', 'w52-tue-fake-holiday-listing'], ['18:00', 'ig-post', 'w52-tue-secrecy'], ['18:00', 'x-img', 'w52-tue-secrecy']]],
+    ['2026-12-23', 'Wed Dec 23', [['13:30', 'ig-post', 'w52-wed-booking-chat'], ['13:30', 'x-img', 'w52-wed-booking-chat'], ['15:00', 'story', 's52-wed-quiz'], ['18:00', 'ig-post', 'w52-wed-real-or-scam-verification'], ['18:00', 'x-img', 'w52-wed-real-or-scam-verification'], ['23:30', 'x-answer', 'w52-wed-real-or-scam-verification']]],
     ['2026-12-24', 'Thu Dec 24 · Christmas Eve', [['12:00', 'story', 's52-thu-answer'], ['15:00', 'ig-post', 'w52-thu-christmas-eve'], ['15:00', 'x-vid', 'w52-thu-video12', 'video12'], ['23:30', 'ig-reel', 'w52-thu-video12', 'video12']]],
     ['2026-12-25', 'Fri Dec 25 · Christmas', [['16:00', 'story', 's52-fri-christmas'], ['16:00', 'x-text', 'w52-fri-christmas']]],
     ['2026-12-26', 'Sat Dec 26 · Boxing Day (UK, Canada, Australia, NZ)', [['10:00', 'story', 's52-sat-boxing-day'], ['10:00', 'ig-reel', 'w52-sat-video13', 'video13'], ['10:00', 'x-vid', 'w52-sat-video13', 'video13'], ['14:00', 'ig-post', 'w52-sat-boxing-day']]],

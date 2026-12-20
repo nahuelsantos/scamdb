@@ -1,4 +1,4 @@
-# How to publish: Mon Dec 21 – Sat Dec 26 · Christmas and Boxing Day
+# How to publish: Mon Dec 21 – Sat Dec 26 · Christmas and Boxing Day (+ three Spain alerts)
 
 Every post, Reel, Story and X post for the week, in order. Times are **your time (Spain)**, US Eastern in brackets.
 
@@ -14,6 +14,21 @@ here: it is the Dispatch version, one post with no link (“link in bio” inste
 **Voice: AI, made from my own.** line stays in the caption.
 
 ## Mon Dec 21
+
+**13:30** (07:30 ET) · **Instagram carousel** · Alerta (España): “Actualiza la app de tu banco”, la app falsa
+- Images, in order: `12-21/w52-mon-fake-bank-app-01-ig.png`, `12-21/w52-mon-fake-bank-app-02-ig.png`, `12-21/w52-mon-fake-bank-app-03-ig.png`, `12-21/w52-mon-fake-bank-app-04-ig.png`
+- Caption: `copy/w52-mon-fake-bank-app.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
+
+**13:30** (07:30 ET) · **X post with image** · Alerta (España): “Actualiza la app de tu banco”, la app falsa · `12-21/w52-mon-fake-bank-app-05-x.png`
+
+```x
+“Su aplicación de banca móvil está obsoleta. Descargue la nueva versión aquí.”
+
+Ese enlace instala una app falsa que lee tus SMS y vacía tu cuenta.
+
+Tu banco no te manda apps por SMS. Instálalas solo desde Google Play o la App Store, buscándolas tú. #estafas
+```
+<sub>260/280 · Alt text: in `copy/w52-mon-fake-bank-app.md`</sub>
 
 **15:00** (09:00 ET) · **Instagram Story** · `stories/s52-mon-theme.png` · Dispatch posts it as is. Highlight: **Scams**.
 
@@ -38,6 +53,21 @@ That’s the point: panic makes you pay fast. Real utilities warn you in writing
 
 ## Tue Dec 22
 
+**12:30** (06:30 ET) · **Instagram Story** · `stories/s52-tue-holiday.png` · Dispatch posts it as is. Highlight: **Scams**.
+
+**13:30** (07:30 ET) · **Instagram carousel** · Viajes de Navidad (España): el alojamiento que no existe
+- Images, in order: `12-22/w52-tue-fake-holiday-listing-01-ig.png`, `12-22/w52-tue-fake-holiday-listing-02-ig.png`, `12-22/w52-tue-fake-holiday-listing-03-ig.png`, `12-22/w52-tue-fake-holiday-listing-04-ig.png`, `12-22/w52-tue-fake-holiday-listing-05-ig.png`
+- Caption: `copy/w52-tue-fake-holiday-listing.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
+
+**13:30** (07:30 ET) · **X post with image** · Viajes de Navidad (España): el alojamiento que no existe · `12-22/w52-tue-fake-holiday-listing-06-x.png`
+
+```x
+Fotos perfectas, precio de chollo y pago por adelantado. Al llegar, el alojamiento no existe.
+
+Antes de reservar estas fiestas: lee las opiniones recientes, busca el edificio en el mapa y paga siempre dentro de la plataforma. #viajes
+```
+<sub>233/280 · Alt text: in `copy/w52-tue-fake-holiday-listing.md`</sub>
+
 **18:00** (12:00 ET) · **Instagram carousel** · How the trick works
 - Images, in order: `12-22/w52-tue-secrecy-01-ig.png`, `12-22/w52-tue-secrecy-02-ig.png`
 - Caption: `copy/w52-tue-secrecy.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
@@ -56,6 +86,21 @@ Got one, scam or genuine? Send it to us (link in bio).
 <sub>263/280 · Alt text: in `copy/w52-tue-secrecy.md`</sub>
 
 ## Wed Dec 23
+
+**13:30** (07:30 ET) · **Instagram carousel** · Alerta (España): “Su reserva podría ser cancelada”, en el chat oficial
+- Images, in order: `12-23/w52-wed-booking-chat-01-ig.png`, `12-23/w52-wed-booking-chat-02-ig.png`, `12-23/w52-wed-booking-chat-03-ig.png`, `12-23/w52-wed-booking-chat-04-ig.png`
+- Caption: `copy/w52-wed-booking-chat.md` → **ig**. Alt text: in the same file (Dispatch sends it to Instagram; by hand: Advanced settings → Accessibility).
+
+**13:30** (07:30 ET) · **X post with image** · Alerta (España): “Su reserva podría ser cancelada”, en el chat oficial · `12-23/w52-wed-booking-chat-05-x.png`
+
+```x
+“Su reserva podría ser cancelada. Verifique su método de pago aquí.”
+
+Puede llegar por el chat oficial de la web de reservas: la cuenta del hotel está robada.
+
+La plataforma nunca te pide datos de pago por mensaje. Mira tu reserva en la app. #estafas
+```
+<sub>252/280 · Alt text: in `copy/w52-wed-booking-chat.md`</sub>
 
 **15:00** (09:00 ET) · **Instagram Story** · `stories/s52-wed-quiz.png` · Dispatch posts it as is. Highlight: **Real or scam?**.
 

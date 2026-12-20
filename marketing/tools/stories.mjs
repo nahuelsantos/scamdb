@@ -32,6 +32,7 @@ export const STORIES = [
   story('2026-12-W51', 's51-thu-answer', answer('w51-wed-real-or-scam-subscription'), 924),
 
   story('2026-12-W52', 's52-mon-theme', theme('Dec 21 – 26', 'Christmas week: [[pick a family code word]]', 'Threats in the cold, secrets, codes, and Boxing Day sales.', 'family'), 931),
+  story('2026-12-W52', 's52-tue-holiday', { type: 'tip', size: S, eyebrow: '<b>Viajes de Navidad</b>', title: 'Antes de reservar: [[busca el alojamiento en el mapa]].', sub: 'Fotos perfectas y precio de chollo no prueban nada. Paga siempre dentro de la plataforma.', icon: 'house', fs: 100, artStyle: ART }, 937),
   story('2026-12-W52', 's52-wed-quiz', quiz('w52-wed-real-or-scam-verification'), 933),
   story('2026-12-W52', 's52-thu-answer', answer('w52-wed-real-or-scam-verification'), 934),
   story('2026-12-W52', 's52-fri-christmas', { type: 'tip', size: S, eyebrow: '<b>Merry Christmas</b>', title: 'No scam advice today.\nJust [[call someone you love]].', sub: 'Back tomorrow.', icon: 'family', fs: 104, artStyle: ART }, 935),
