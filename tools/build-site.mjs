@@ -14,6 +14,7 @@ import { feed } from '../site/templates/feed.js';
 import { report } from '../site/templates/report.js';
 import { trends } from '../site/templates/trends.js';
 import { FAVICON } from '../site/templates/logo.js';
+import { SITE, SHOW_TRENDS } from '../site/templates/layout.js';
 
 export { esc } from '../site/templates/html.js';
 
@@ -59,6 +60,14 @@ export function buildSite(repo, outDir, meta, root) {
   put('report/index.html', report(c));
   put('trends/index.html', trends(c));
   put('404.html', notfound(ctx));
+
+  // For search engines: the public pages. Left out: the private review page, the account page (nothing to find there)
+  // and trends while it is out of the menu. Cloudflare adds its own rules above this robots.txt.
+  const pages = ['', 'catalogue/', 'docs/', 'contribute/', 'feed/', 'report/', ...(SHOW_TRENDS ? ['trends/'] : [])];
+  const urls = [...pages.map((path) => `<url><loc>${SITE}/${path}</loc></url>`),
+    ...repo.entries.map((e) => `<url><loc>${SITE}/catalogue/${e.id}/</loc><lastmod>${e.updated}</lastmod></url>`)];
+  put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`);
+  put('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
   for (const f of readdirSync(join(CODE, 'site/assets'))) copy(join(CODE, 'site/assets', f), `assets/${f}`);
   put('assets/favicon.svg', FAVICON);

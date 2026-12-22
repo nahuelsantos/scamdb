@@ -344,3 +344,20 @@ test('the docs list the API limits, and they match the Worker', async () => {
     `${FEED_DAILY} a day, ${BURST.feed} a minute`, 'too_fast', 'Retry-After']) assert.ok(html.includes(want), want);
   rmSync(dir, { recursive: true });
 });
+
+test('the sitemap lists every public page once, with the date an entry changed, and robots.txt points to it', () => {
+  const { dir, page } = build();
+  const xml = page('sitemap.xml');
+  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  assert.deepEqual([...locs].sort(), ['', 'catalogue/', 'catalogue/ar/ejemplo/', 'catalogue/ar/xss/', 'catalogue/br/exemplo/',
+    'contribute/', 'docs/', 'feed/', 'report/'].map((p) => `https://scamdb.dev/${p}`).sort());
+  const { updated } = JSON.parse(readFileSync(join(dir, 'data/ar/scams/ejemplo.json')));
+  assert.ok(xml.includes(`<loc>https://scamdb.dev/catalogue/ar/ejemplo/</loc><lastmod>${updated}</lastmod>`));
+  for (const loc of locs) {
+    const html = page(`${loc.slice('https://scamdb.dev/'.length)}index.html`);
+    assert.ok(html.includes(`<link rel="canonical" href="${loc}">`), `${loc} is its page's canonical`);
+    assert.equal(html.includes('name="robots"'), false, `${loc} may be indexed`);
+  }
+  assert.equal(page('robots.txt'), 'User-agent: *\nAllow: /\n\nSitemap: https://scamdb.dev/sitemap.xml\n');
+  rmSync(dir, { recursive: true });
+});
