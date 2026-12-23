@@ -16,21 +16,21 @@
     "en": "“Call us if you don’t recognise this transfer”: the fake bank"
   },
   "how": {
-    "es": "Te llega un SMS, a veces en el mismo hilo que los mensajes reales de tu banco, sobre una transferencia o un cargo que no has hecho, con un teléfono para llamar. Quien contesta dice ser del departamento de seguridad y te guía para “proteger” tu dinero pasándolo a una “cuenta de seguridad”. En otra variante te hacen instalar una app y acercar la tarjeta al móvil, y luego sacan dinero en cajeros. Tu banco nunca te pedirá mover tu dinero a otra cuenta ni acercar la tarjeta al móvil.",
-    "en": "You get a text, sometimes in the same thread as your bank’s real messages, about a transfer or a charge you didn’t make, with a number to call. The person who answers says they’re from the security department and guides you to “protect” your money by moving it to a “safety account”. In another version they get you to install an app and hold your card to the phone, then take cash from ATMs. Your bank will never ask you to move your money to another account or hold your card to your phone."
+    "es": "Te llega un SMS, a veces en el mismo hilo que los mensajes reales de tu banco, sobre una transferencia o un cargo que no has hecho, con un teléfono para llamar. Otra versión empieza con una llamada automática del “departamento de fraude” que te avisa de un cargo y te pide pulsar 1 si no lo reconoces; el falso agente que atiende ya sabe tu nombre, te pregunta en qué números termina tu tarjeta y te dice que se ha vinculado un móvil desconocido a tu banca online. Quien contesta dice ser del departamento de seguridad y te guía para “proteger” tu dinero pasándolo a una “cuenta de seguridad”. En otra variante te hacen instalar una app y acercar la tarjeta al móvil, y luego sacan dinero en cajeros. Tu banco nunca te pedirá mover tu dinero a otra cuenta ni acercar la tarjeta al móvil.",
+    "en": "You get a text, sometimes in the same thread as your bank’s real messages, about a transfer or a charge you didn’t make, with a number to call. Another version starts with an automated call from the “fraud department” warning you about a charge and asking you to press 1 if you don’t recognise it; the fake agent who picks up already knows your name, asks what digits your card ends in and says an unknown phone has been linked to your online banking. The person who answers says they’re from the security department and guides you to “protect” your money by moving it to a “safety account”. In another version they get you to install an app and hold your card to the phone, then take cash from ATMs. Your bank will never ask you to move your money to another account or hold your card to your phone."
   },
   "steps": [
     {
       "text": {
-        "es": "Te llega un SMS del banco por una transferencia o un cargo que no reconoces.",
-        "en": "You get a text from the bank about a transfer or charge you don’t recognise."
+        "es": "Te llega un SMS o una llamada automática del banco por un cargo que no reconoces.",
+        "en": "You get a text or an automated call from the bank about a charge you don’t recognise."
       },
       "signal": "impersonation"
     },
     {
       "text": {
-        "es": "Te dicen que llames ya a un número para cancelarlo.",
-        "en": "They tell you to call a number right away to cancel it."
+        "es": "Te dicen que llames ya a un número, o que pulses 1, para cancelarlo.",
+        "en": "They tell you to call a number right away, or press 1, to cancel it."
       },
       "signal": "urgency"
     },
@@ -65,6 +65,14 @@
       },
       "channel": "phone",
       "synthetic": true
+    },
+    {
+      "text": {
+        "es": "Le llamamos desde prevención del fraude de su banco. Hemos detectado una compra online con su tarjeta. Si no reconoce este cargo, pulse 1.",
+        "en": "We are calling from your bank’s fraud prevention team. We have detected an online purchase with your card. If you don’t recognise this charge, press 1."
+      },
+      "channel": "phone",
+      "synthetic": true
     }
   ],
   "phrases": {
@@ -77,7 +85,11 @@
       "departamento de seguridad del banco",
       "acercar la tarjeta al movil",
       "me llamaron del banco",
-      "proteger su dinero"
+      "proteger su dinero",
+      "si no reconoce este cargo pulse 1",
+      "llamada automatica del departamento de fraude",
+      "vinculado un dispositivo a su banca online",
+      "en que numeros termina su tarjeta"
     ],
     "en": [
       "transfer i don't recognise",
@@ -86,7 +98,10 @@
       "bank security department called",
       "hold my card to the phone",
       "safety backup account",
-      "move my money to protect it"
+      "move my money to protect it",
+      "press 1 if you don't recognise this charge",
+      "automated call from the bank fraud team",
+      "a new device was linked to my online banking"
     ]
   },
   "phrasesTranslated": {
@@ -115,22 +130,24 @@
     "es": [
       "Un SMS con un teléfono para llamar, aunque salga en el hilo de tu banco.",
       "Te piden mover tu dinero a otra cuenta para “protegerlo”.",
-      "Te piden instalar una app o acercar la tarjeta al móvil."
+      "Te piden instalar una app o acercar la tarjeta al móvil.",
+      "Una llamada automática que te pide pulsar una tecla, o un “agente” que te pregunta datos de tu tarjeta o te habla de un móvil vinculado que no es tuyo."
     ],
     "en": [
       "A text with a number to call, even if it appears in your bank’s thread.",
       "They ask you to move your money to another account to “protect” it.",
-      "They ask you to install an app or hold your card to the phone."
+      "They ask you to install an app or hold your card to the phone.",
+      "An automated call asking you to press a key, or an “agent” who asks for your card details or mentions a phone linked to your account that isn’t yours."
     ]
   },
   "whatToDo": {
     "es": [
-      "No llames al número del SMS. Cuelga y llama tú al teléfono de tu tarjeta o de la app oficial.",
+      "No llames al número del SMS ni pulses ninguna tecla en una llamada automática. Cuelga y llama tú al teléfono de tu tarjeta o de la app oficial.",
       "Si ya transferiste o te sacaron dinero, avisa a tu banco enseguida y reclama la operación.",
       "Con la denuncia, reclama a tu banco; si no te da solución, reclama al Banco de España."
     ],
     "en": [
-      "Don’t call the number in the text. Hang up and call the number on your card or in the official app yourself.",
+      "Don’t call the number in the text or press any key on an automated call. Hang up and call the number on your card or in the official app yourself.",
       "If you already transferred money or it was taken, tell your bank straight away and dispute it.",
       "With your police report, claim from your bank; if it doesn’t help, complain to the Banco de España."
     ]
@@ -154,9 +171,21 @@
       "publisher": "INCIBE",
       "url": "https://www.incibe.es/linea-de-ayuda-en-ciberseguridad/casos-reales/nuevo-tipo-de-fraude-relay-attack-tras-un-sms-bancario-aparentemente-real",
       "date": "2026-06-23"
+    },
+    {
+      "title": "“El cargo se hará efectivo al finalizar esta llamada”: cómo los timadores suplantan a los bancos para avisarte de una falsa transferencia y conseguir tus datos",
+      "publisher": "Maldita.es",
+      "url": "https://maldita.es/prebunking/20261209/el-cargo-se-hara-efectivo-al-finalizar-esta-llamada-como-los-timadores-suplantan-a-los-bancos-para-avisarte-de-una-falsa-transferencia-y-conseguir-tus-datos/",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Golpe a la estafa de la alerta bancaria: 43 detenidos, uno en Vigo, tras sustraer un millón de euros",
+      "publisher": "Galiciapress",
+      "url": "https://www.galiciapress.es/articulo/ultima-hora/2026-11-12/6089124-golpe-estafa-alerta-bancaria-43-detenidos-vigo-sustraer-millon-euros",
+      "date": "2026-11-12"
     }
   ],
-  "updated": "2026-11-16",
+  "updated": "2026-12-23",
   "story": {
     "es": "Una persona recibió un SMS desde el mismo número que su banco sobre movimientos sospechosos y llamó al teléfono que aparecía. Un falso agente le mandó por WhatsApp una app para instalar y le pidió acercar la tarjeta al móvil. Después vio varias retiradas de dinero en cajeros (caso atendido por el 017 de INCIBE).",
     "en": "A person got a text from the same number as their bank about suspicious activity and called the number in it. A fake agent sent them an app to install over WhatsApp and asked them to hold their card to the phone. Later they found several cash withdrawals at ATMs (case handled by INCIBE’s 017 helpline)."
